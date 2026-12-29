@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0b1120">
+<meta name="description" content="Soccer FC Manager Career — Contract & Agent Pro Edition v14. 5 Liga Paralel, Negosiasi 2 Tahap, Agen Wonderkid, Hype Media, Drama & iPhone Manajer.">
+<title>Soccer FC Manager Career — Contract &amp; Agent Pro</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1120'/%3E%3Cpath d='M32 7L51 14.5V31C51 44 42.2 53 32 57C21.8 53 13 44 13 31V14.5L32 7Z' fill='%23111c33' stroke='%2310b981' stroke-width='3'/%3E%3Ccircle cx='32' cy='31' r='10' fill='none' stroke='%23fff' stroke-width='2.3'/%3E%3Cpolygon points='32,24 37.5,28 35.4,34.5 28.6,34.5 26.5,28' fill='%2310b981'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b1120;--card:#152036;--card2:#1b2944;--bd:rgba(148,163,184,.18);--tx:#f1f5f9;--mu:#94a3b8;--em:#10b981;--gd:#fbbf24;--bl:#38bdf8;--rd:#ef4444;--or:#f97316;--pk:#ec4899;--pu:#8b5cf6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13.5px;line-height:1.4;min-height:100vh;overflow-x:hidden}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:none;background:none}
+.hidden{display:none!important}.flex{display:flex}.fcol{display:flex;flex-direction:column}.ic{align-items:center}.jb{justify-content:space-between}.jc{justify-content:center}.wrap{flex-wrap:wrap}.g1{gap:4px}.g2{gap:8px}.g3{gap:12px}
+.mu{color:var(--mu)}.em{color:var(--em)}.gd{color:var(--gd)}.rd{color:var(--rd)}.bl{color:var(--bl)}.or{color:var(--or)}.xs{font-size:11px}.sm{font-size:12px}.lg{font-size:16.5px}.b{font-weight:700}.xb{font-weight:900}
+.mt1{margin-top:4px}.mt2{margin-top:8px}.mt3{margin-top:12px}.mb1{margin-bottom:4px}.mb2{margin-bottom:8px}.mb3{margin-bottom:12px}.w100{width:100%}.tc{text-align:center}.tr{text-align:right}.cut{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:8px 13px;border-radius:10px;font-weight:700;font-size:12.5px;background:var(--card2);border:1px solid var(--bd);color:var(--tx);transition:.12s}
+.btn:hover:not(:disabled){filter:brightness(1.12)}.btn:active:not(:disabled){transform:scale(.97)}.btn:disabled{opacity:.42;cursor:not-allowed}
+.bp{background:linear-gradient(135deg,#10b981,#059669);border-color:transparent;color:#fff}
+.bg{background:linear-gradient(135deg,#f59e0b,#d97706);border-color:transparent;color:#0b1120}
+.bd{background:linear-gradient(135deg,#ef4444,#b91c1c);border-color:transparent;color:#fff}
+.bb{background:linear-gradient(135deg,#0ea5e9,#2563eb);border-color:transparent;color:#fff}
+.bpu{background:linear-gradient(135deg,#8b5cf6,#6366f1);border-color:transparent;color:#fff}
+.bgh{background:transparent;border:1px solid var(--bd)}.bsm{padding:5px 9px;font-size:11.5px;border-radius:8px}.bxs{padding:3px 7px;font-size:10.5px;border-radius:7px}
+.tag{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:99px;font-size:10px;font-weight:700;background:rgba(148,163,184,.16);white-space:nowrap}
+.t-em{background:rgba(16,185,129,.2);color:#34d399;border:1px solid rgba(16,185,129,.35)}
+.t-gd{background:rgba(251,191,36,.2);color:#fcd34d;border:1px solid rgba(251,191,36,.35)}
+.t-rd{background:rgba(239,68,68,.22);color:#fca5a5;border:1px solid rgba(239,68,68,.35)}
+.t-bl{background:rgba(56,189,248,.2);color:#7dd3fc;border:1px solid rgba(56,189,248,.3)}
+.t-or{background:rgba(249,115,22,.22);color:#fdba74;border:1px solid rgba(249,115,22,.35)}
+.t-pk{background:rgba(236,72,153,.22);color:#f9a8d4;border:1px solid rgba(236,72,153,.35)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:13px;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.sub{background:rgba(11,17,32,.55);border:1px solid var(--bd);border-radius:10px;padding:9px}
+.g2c{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g3c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.g4c{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+@media(max-width:720px){.g2c-m{grid-template-columns:1fr!important}.g3c{grid-template-columns:repeat(2,minmax(0,1fr))}.g4c{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.g2c-m{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.inp,.sel{width:100%;padding:8px 10px;border-radius:9px;background:#0d1629;border:1px solid var(--bd);color:var(--tx);outline:none}
+.inp:focus,.sel:focus{border-color:var(--em)}input[type=range]{width:100%;accent-color:var(--em)}
+.bar{width:100%;height:7px;background:rgba(255,255,255,.09);border-radius:99px;overflow:hidden}.bf{height:100%;border-radius:99px;transition:.25s}
+#fatal{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+#boot{min-height:100vh;padding:18px 12px 36px;background:radial-gradient(circle at 20% 8%,rgba(16,185,129,.18),transparent 45%),radial-gradient(circle at 80% 92%,rgba(251,191,36,.12),transparent 45%),var(--bg);display:flex;justify-content:center}
+.bw{width:100%;max-width:820px}.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:7px;max-height:250px;overflow-y:auto}
+.copt{text-align:left;padding:9px;border-radius:10px;background:#0e182d;border:1.5px solid var(--bd)}.copt.act{border-color:var(--em);background:rgba(16,185,129,.14)}
+.pill{padding:6px 11px;border-radius:99px;font-size:11.5px;font-weight:700;background:#0e182d;border:1px solid var(--bd);color:var(--mu)}.pill.act{background:var(--em);color:#052e16;border-color:transparent}
+.dbtn{padding:9px 6px;border-radius:10px;text-align:center;background:#0e182d;border:1.5px solid var(--bd);font-weight:700}
+.dbtn.e{border-color:#10b981;background:rgba(16,185,129,.16);color:#34d399}
+.dbtn.m{border-color:#f97316;background:rgba(249,115,22,.16);color:#fdba74}
+.dbtn.h{border-color:#ef4444;background:rgba(239,68,68,.18);color:#fca5a5}
+#app{min-height:100vh;padding-bottom:74px}
+.top{position:sticky;top:0;z-index:40;background:rgba(11,17,32,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd);padding:8px 11px}
+.topi,.stripi,.main{max-width:1100px;margin:0 auto}
+.strip{background:#0e1628;border-bottom:1px solid var(--bd);padding:6px 11px;overflow-x:auto;white-space:nowrap}
+.chip{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.05);border:1px solid var(--bd);padding:3px 9px;border-radius:99px;font-size:11.5px;font-weight:700;margin-right:6px}
+.main{padding:12px 11px 22px}
+.bnav{position:fixed;bottom:0;left:0;right:0;z-index:45;background:rgba(11,17,32,.96);border-top:1px solid var(--bd);display:flex;justify-content:space-around;padding:5px 3px max(5px,env(safe-area-inset-bottom))}
+.nb{flex:1;display:flex;flex-direction:column;align-items:center;font-size:10px;font-weight:700;color:var(--mu);padding:4px 2px;border-radius:9px;position:relative;max-width:92px}
+.nb .ic0{font-size:17px}.nb.act{color:var(--em);background:rgba(16,185,129,.12)}
+.ndot{position:absolute;top:1px;right:15%;background:var(--rd);color:#fff;font-size:9px;min-width:14px;height:14px;border-radius:99px;display:inline-flex;align-items:center;justify-content:center;padding:0 3px}
+.fab{position:fixed;right:12px;bottom:72px;z-index:50;width:54px;height:54px;border-radius:16px;background:linear-gradient(145deg,#1e293b,#0f172a);border:2px solid var(--em);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:21px;box-shadow:0 12px 26px rgba(0,0,0,.55)}
+.fab span{font-size:8.5px;font-weight:800;color:var(--em)}.fabb{position:absolute;top:-6px;right:-6px;background:var(--rd);color:#fff;font-size:10px;font-weight:800;min-width:20px;height:20px;border-radius:99px;display:flex;align-items:center;justify-content:center;border:2px solid var(--bg)}
+.twrap{width:100%;overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:7px 5px;text-align:left;border-bottom:1px solid rgba(148,163,184,.1);white-space:nowrap}th{color:var(--mu);font-size:10.5px;text-transform:uppercase;background:rgba(11,17,32,.45)}tr.me{background:rgba(16,185,129,.13);font-weight:700}
+.crest{width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;border:2px solid rgba(255,255,255,.22);flex-shrink:0}
+.hero{background:linear-gradient(135deg,#0f2922,#111c33 55%,#1e1b4b);border:1px solid rgba(16,185,129,.35);border-radius:15px;padding:14px}
+.hero.derby{background:linear-gradient(135deg,#450a0a,#1b1126 50%,#431407);border-color:rgba(249,115,22,.65)}
+.mbg{position:fixed;inset:0;z-index:100;background:rgba(2,6,23,.84);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:10px;overflow-y:auto}
+.mod{width:100%;max-width:610px;max-height:92vh;overflow-y:auto;background:#121c30;border:1px solid var(--bd);border-radius:17px;padding:14px;box-shadow:0 24px 60px rgba(0,0,0,.65)}
+.mod.wide{max-width:790px}.mt{font-size:16px;font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:9px}
+.pbox{position:relative;width:100%;background:#0f3a20;border-radius:11px;overflow:hidden;border:2px solid rgba(255,255,255,.2)}
+#mcv{display:block;width:100%;height:auto;aspect-ratio:16/9}
+#gfl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900;color:#fff;text-shadow:0 4px 16px #000;background:rgba(16,185,129,.22);opacity:0;pointer-events:none;transition:.2s}#gfl.show{opacity:1}
+.feed{height:118px;overflow-y:auto;background:#0a101f;border:1px solid var(--bd);border-radius:9px;padding:7px;font-size:11.5px}.fi{padding:3px 0;border-bottom:1px dashed rgba(148,163,184,.12);display:flex;gap:6px}
+.ipbg{position:fixed;inset:0;z-index:120;background:rgba(2,6,23,.86);backdrop-filter:blur(7px);display:flex;align-items:center;justify-content:center;padding:8px}
+.ip{width:100%;max-width:380px;height:min(86vh,730px);background:#0a0a0f;border-radius:40px;border:6px solid #334155;box-shadow:0 24px 65px rgba(0,0,0,.8);display:flex;flex-direction:column;overflow:hidden;position:relative}
+.ipsb{display:flex;justify-content:space-between;padding:10px 20px 6px;font-size:11.5px;font-weight:700;background:#0a0a0f;position:relative;flex-shrink:0}
+.island{position:absolute;top:7px;left:50%;transform:translateX(-50%);min-width:92px;max-width:230px;height:25px;padding:0 11px;background:#000;border-radius:99px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:.25s;border:1px solid rgba(255,255,255,.08);z-index:5}
+.island.exp{min-width:210px;height:31px;border-color:var(--em);color:#34d399;background:#0f172a}
+.ipscr{flex:1;overflow-y:auto;background:#0f172a;display:flex;flex-direction:column}
+.iphome{flex:1;padding:20px 16px;background:linear-gradient(165deg,#064e3b,#0f172a 50%,#1e1b4b);display:flex;flex-direction:column;justify-content:space-between}
+.iapps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 8px;margin-top:12px}
+.iapp{display:flex;flex-direction:column;align-items:center;gap:4px;position:relative}
+.iico{width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:25px;box-shadow:0 5px 12px rgba(0,0,0,.4)}
+.ibadge{position:absolute;top:-4px;right:2px;background:#ef4444;color:#fff;font-size:9.5px;font-weight:800;min-width:17px;height:17px;border-radius:99px;display:flex;align-items:center;justify-content:center;padding:0 4px}
+.ipdock{background:rgba(15,23,42,.82);border-top:1px solid rgba(255,255,255,.1);padding:7px 12px;display:flex;justify-content:space-around;flex-shrink:0}
+.hbar{width:110px;height:4px;border-radius:99px;background:rgba(255,255,255,.45);margin:5px auto 7px;cursor:pointer}
+.wabin{background:#1e293b;border-radius:12px 12px 12px 2px;padding:7px 9px;max-width:86%;align-self:flex-start;font-size:12px}
+.wabout{background:#065f46;border-radius:12px 12px 2px 12px;padding:7px 9px;max-width:86%;align-self:flex-end;font-size:12px}
+#ccv{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:200}
+#toasts{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:300;display:flex;flex-direction:column;gap:5px;width:min(92vw,360px);pointer-events:none}
+.toast{background:rgba(15,23,42,.96);border:1px solid var(--em);padding:8px 12px;border-radius:11px;font-size:12px;font-weight:700;text-align:center;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+</style>
+</head>
+<body>
+<div id="fatal" class="hidden"><div style="font-size:40px">⚠️</div><h2>Safe Boot Aktif</h2><p id="fmsg" class="mu sm"></p><div class="flex g2 mt3"><button class="btn bp" onclick="location.reload()">🔄 Muat Ulang</button><button class="btn bd" onclick="hardReset()">🗑️ Reset Darurat</button></div></div>
+<div id="toasts"></div><canvas id="ccv" class="hidden"></canvas>
+
+<div id="boot"><div class="bw">
+  <div class="fcol ic tc mb3">
+    <svg viewBox="0 0 64 64" width="76" height="76">
+      <rect width="64" height="64" rx="16" fill="#0b1120"/>
+      <path d="M32 6L52 14V31C52 44.5 42.8 53.8 32 58C21.2 53.8 12 44.5 12 31V14L32 6Z" fill="#111c33" stroke="#10b981" stroke-width="2.6"/>
+      <circle cx="32" cy="31" r="10.5" fill="none" stroke="#fff" stroke-width="2.2"/>
+      <polygon points="32,23.5 38,28 35.7,35 28.3,35 26,28" fill="#10b981"/>
+      <path d="M24 17.5L32 13L40 17.5" fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+    <div style="font-size:24px;font-weight:900;margin-top:8px">Soccer FC Manager Career</div>
+    <div class="xs em b" style="letter-spacing:1.4px">CONTRACT &amp; AGENT PRO EDITION • v14</div>
+    <div class="flex g1 wrap jc mt2">
+      <span class="tag t-em">5 Liga Paralel (96 Klub)</span><span class="tag t-gd">Negosiasi 2 Tahap</span><span class="tag t-pk">Hype Media &amp; Agen</span><span class="tag t-bl">iPhone Manajer</span>
+    </div>
+  </div>
+  <div id="cont-box" class="card mb2 hidden" style="border-color:rgba(16,185,129,.5)">
+    <div class="flex ic jb wrap g2"><div><div class="xs em b">SAVE DITEMUKAN</div><div id="cont-info" class="b lg"></div></div><div class="flex g2"><button class="btn bp" onclick="resumeGame()">▶️ Lanjutkan</button><button class="btn bgh bsm" onclick="openSave()">💾 Import/Export</button></div></div>
+  </div>
+  <div class="card">
+    <div class="xb lg mb2">🚀 Mulai Karir Baru</div>
+    <div class="g2c-m mb2">
+      <div><label class="xs mu b">NAMA MANAJER</label><input id="bmgr" class="inp mt1" value="Coach Nusantara" maxlength="26"></div>
+      <div><label class="xs mu b">MODE FREKUENSI DRAMA</label><div class="flex g2 mt1"><button id="bd-n" class="btn bsm w100" style="border-color:var(--em)" onclick="setBD('normal')">⚖️ Normal</button><button id="bd-c" class="btn bsm w100" onclick="setBD('chaos')">🔥 Penuh Drama!</button></div></div>
+    </div>
+    <div class="mb2"><label class="xs mu b">TINGKAT KESULITAN AI</label>
+      <div class="g3c mt1">
+        <button id="df-easy" class="dbtn" onclick="setDF('easy')">🟢 Santai (Easy)<div class="xs mu">User +6 / AI -5</div></button>
+        <button id="df-medium" class="dbtn m" onclick="setDF('medium')">🟠 Menantang<div class="xs mu">Adil 50/50</div></button>
+        <button id="df-hard" class="dbtn" onclick="setDF('hard')">🔴 Hard (Susah)<div class="xs mu">AI +5 &amp; Adaptif</div></button>
+      </div>
+    </div>
+    <div class="mb2"><label class="xs mu b">1. PILIH LIGA</label><div id="blgs" class="flex g1 wrap mt1"></div></div>
+    <div class="mb2"><label class="xs mu b">2. PILIH KLUB</label><div id="bclb" class="cgrid mt1"></div></div>
+    <div class="flex jb wrap g2 mt3"><button class="btn bgh bsm" onclick="openSave()">📥 Import Save</button><button class="btn bp" style="padding:11px 22px;font-size:14px" onclick="startNew()">⚽ Mulai Karir</button></div>
+  </div>
+</div></div>
+
+<div id="app" class="hidden">
+  <header class="top"><div class="topi flex ic jb g2">
+    <div class="flex ic g2 cut">
+      <svg viewBox="0 0 64 64" width="30" height="30"><rect width="64" height="64" rx="14" fill="#0f172a"/><path d="M32 6L52 14V31C52 44.5 42.8 53.8 32 58C21.2 53.8 12 44.5 12 31V14L32 6Z" fill="#111c33" stroke="#10b981" stroke-width="3"/><polygon points="32,24 37.5,28 35.4,34.5 28.6,34.5 26.5,28" fill="#10b981"/></svg>
+      <div class="cut"><div id="hcl" class="xb cut">Soccer FC</div><div id="hsu" class="xs mu">Musim 1 • Pekan 1</div></div>
+    </div>
+    <div class="flex g1">
+      <button id="bsfx" class="btn bgh bxs" onclick="toggleSfx()">🔊</button>
+      <button class="btn bgh bxs" onclick="openSave()">💾 Save</button>
+      <button class="btn bgh bxs" onclick="goBoot()">🏠</button>
+    </div>
+  </div></header>
+  <div class="strip"><div class="stripi" id="strip"></div></div>
+  <main class="main">
+    <div id="t-home"></div><div id="t-squad" class="hidden"></div><div id="t-transfer" class="hidden"></div>
+    <div id="t-agents" class="hidden"></div><div id="t-leagues" class="hidden"></div><div id="t-sponsors" class="hidden"></div><div id="t-board" class="hidden"></div>
+  </main>
+  <button class="fab" onclick="openIP()">📱<span>iPhone</span><span id="fabn" class="fabb hidden">0</span></button>
+  <nav class="bnav">
+    <button class="nb act" data-t="home" onclick="goTab('home')"><span class="ic0">🏠</span>Beranda</button>
+    <button class="nb" data-t="squad" onclick="goTab('squad')"><span class="ic0">👥</span>Skuad<span id="nd-sq" class="ndot hidden">!</span></button>
+    <button class="nb" data-t="transfer" onclick="goTab('transfer')"><span class="ic0">💼</span>Transfer<span id="nd-tr" class="ndot hidden">0</span></button>
+    <button class="nb" data-t="agents" onclick="goTab('agents')"><span class="ic0">🕵️</span>Agen</button>
+    <button class="nb" data-t="leagues" onclick="goTab('leagues')"><span class="ic0">🏆</span>5 Liga</button>
+    <button class="nb" data-t="sponsors" onclick="goTab('sponsors')"><span class="ic0">🤝</span>Sponsor</button>
+    <button class="nb" data-t="board" onclick="goTab('board')"><span class="ic0">🏛️</span>Direksi</button>
+  </nav>
+</div>
+
+<div id="mroot"></div>
+
+<div id="lmod" class="mbg hidden"><div class="mod wide">
+  <div class="sub flex ic jb g2 mb2">
+    <div class="flex ic g2" style="flex:1;min-width:0"><div id="lhc" class="crest" style="width:32px;height:32px;font-size:11px">H</div><div class="cut"><div id="lhn" class="xb sm cut">H</div><div id="lhcr" class="xs rd"></div></div></div>
+    <div class="tc" style="min-width:104px"><div id="lsc" style="font-size:24px;font-weight:900;letter-spacing:2px">0 - 0</div><div class="flex jc g1"><span id="lmn" class="tag t-em">0'</span><span id="lwt" class="tag t-bl">☀️ Cerah</span></div></div>
+    <div class="flex ic g2 tr" style="flex:1;min-width:0;justify-content:flex-end"><div class="cut"><div id="lan" class="xb sm cut">A</div><div id="lacr" class="xs rd"></div></div><div id="lac" class="crest" style="width:32px;height:32px;font-size:11px">A</div></div>
+  </div>
+  <div id="laib" class="sub mb2 tc xs hidden" style="border-color:rgba(249,115,22,.55);padding:5px"></div>
+  <div class="pbox"><canvas id="mcv" width="640" height="360"></canvas><div id="gfl">⚽ GOOOLLL!</div></div>
+  <div class="flex jb ic wrap g1 mt2">
+    <div class="flex g1"><button id="lps" class="btn bsm" onclick="togglePause()">⏸️ Jeda</button><button id="lsp1" class="btn bsm" onclick="setSpd(1)">1x</button><button id="lsp2" class="btn bsm" onclick="setSpd(2)">2x</button><button id="lsp4" class="btn bsm" onclick="setSpd(4)">4x</button></div>
+    <div class="flex g1"><select id="ltac" class="sel" style="width:auto;padding:4px 7px;font-size:11.5px" onchange="chTac(this.value)"><option value="parkir">🚌 Parkir Bus</option><option value="balanced" selected>⚖️ Seimbang</option><option value="attack">🔥 Gaspol Nyerang</option><option value="tikitaka">🎯 Tiki-Taka</option><option value="utang">🏃 Kejar Kayak Utang</option></select><button id="lsub" class="btn bb bsm" onclick="openSubs()">🔄 Sub (5)</button></div>
+  </div>
+  <div class="g4c mt2 tc">
+    <div class="sub" style="padding:4px"><div class="xs mu">Possession</div><div id="lpst" class="b xs">50-50</div></div>
+    <div class="sub" style="padding:4px"><div class="xs mu">Shots</div><div id="lsht" class="b xs">0-0</div></div>
+    <div class="sub" style="padding:4px"><div class="xs mu">On Target</div><div id="lsot" class="b xs">0-0</div></div>
+    <div class="sub" style="padding:4px"><div class="xs mu">Fouls</div><div id="lfls" class="b xs">0-0</div></div>
+  </div>
+  <div id="lfd" class="feed mt2"></div>
+  <div id="lft" class="flex jc g2 mt2"></div>
+</div></div>
+
+<div id="ipov" class="ipbg hidden" onclick="if(event.target===this)closeIP()">
+  <div class="ip">
+    <div class="island" id="isl" onclick="openIPApp('home')">● Soccer OS</div>
+    <div class="ipsb"><span id="iclk">14:28</span><span></span><span>5G 🔋 94%</span></div>
+    <div id="ipscr" class="ipscr"></div>
+    <div class="ipdock">
+      <button class="btn bgh bxs" style="border:none;font-size:21px" onclick="openIPApp('wa')">💬</button>
+      <button class="btn bgh bxs" style="border:none;font-size:21px" onclick="openIPApp('ig')">📸</button>
+      <button class="btn bgh bxs" style="border:none;font-size:21px" onclick="openIPApp('tt')">🎵</button>
+      <button class="btn bgh bxs" style="border:none;font-size:21px" onclick="openIPApp('x')">𝕏</button>
+      <button class="btn bgh bxs" style="border:none;font-size:18px;color:#ef4444" onclick="closeIP()">✕</button>
+    </div>
+    <div class="hbar" onclick="openIPApp('home')"></div>
+  </div>
+</div>
+
+<script>
+"use strict";
+const KEY="soccer_fc_contract_pro_v14";
+let G=null,boot={lg:"idn",cl:"idn_0",diff:"medium",drama:"normal"},curTab="home",selLg="idn",lgSub="tbl",trFlt={lg:"all",pos:"all",free:false,hype:false,q:""},ipApp="home",waWho="bos";
+let LM=null,rafId=null,champRaf=null,seq=1;
+
+window.onerror=function(m){try{if(!window.__ok){$("fatal").classList.remove("hidden");$("fmsg").textContent="Kendala teknis: "+m;}}catch(e){}};
+const $=id=>document.getElementById(id);
+const rand=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+const rf=(a,b)=>Math.random()*(b-a)+a;
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const clp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const esc=s=>String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const uid=p=>p+"_"+(++seq)+"_"+Math.random().toString(36).slice(2,5);
+
+/* SFX */
+const SFX={c:null,on:true,ok(){if(!this.on)return null;try{if(!this.c){const A=window.AudioContext||window.webkitAudioContext;if(A)this.c=new A();}if(this.c&&this.c.state==="suspended")this.c.resume();return this.c;}catch(e){return null;}},
+  t(f,d,ty="sine",v=.05,dl=0){const c=this.ok();if(!c)return;try{const o=c.createOscillator(),g=c.createGain();o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(.0001,c.currentTime+dl);g.gain.exponentialRampToValueAtTime(v,c.currentTime+dl+.012);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+dl+d);o.connect(g);g.connect(c.destination);o.start(c.currentTime+dl);o.stop(c.currentTime+dl+d+.02);}catch(e){}},
+  wh(){this.t(1900,.2,"triangle",.05,0);this.t(1750,.12,"sine",.04,.1)},
+  gl(){this.t(523,.12,"triangle",.07,0);this.t(659,.15,"triangle",.07,.1);this.t(784,.25,"triangle",.08,.2)},
+  nt(){this.t(880,.08,"sine",.04,0);this.t(1174,.12,"sine",.04,.07)},
+  cd(){this.t(250,.16,"sawtooth",.045,0)},
+  cs(){this.t(1046,.08,"triangle",.05,0);this.t(1318,.16,"triangle",.05,.07)}};
+function toggleSfx(){SFX.on=!SFX.on;if(G){G.sfx=SFX.on;save();}$("bsfx").textContent=SFX.on?"🔊":"🔇";toast(SFX.on?"🔊 Suara aktif":"🔇 Suara dimatikan");}
+function toast(msg,cls=""){const d=document.createElement("div");d.className="toast";if(cls==="rd")d.style.borderColor="#ef4444";if(cls==="or")d.style.borderColor="#f97316";d.textContent=msg;$("toasts").appendChild(d);setTimeout(()=>d.remove(),2700);}
+
+const DIFF={
+  easy:{lb:"🟢 Santai (Easy)",uO:6,aO:-5,uG:1.35,aG:.65,cnt:false,stk:false,gkF:0,aw:0,hm:2,st:.5,bf:1.4},
+  medium:{lb:"🟠 Menantang (Medium)",uO:0,aO:0,uG:1,aG:1,cnt:false,stk:false,gkF:.08,aw:1,hm:1,st:1,bf:1},
+  hard:{lb:"🔴 Hard (Susah 🔥)",uO:0,aO:5,uG:.85,aG:1.25,cnt:true,stk:true,gkF:.25,aw:3,hm:2,st:1.35,bf:.78}
+};
+
+/* 5 LIGA (96 KLUB) */
+const LGS=[
+  {id:"idn",nm:"Liga Nusantara 1",fl:"🇮🇩",cl:[
+    ["Persip Bandeng","PBD",77,"#1d4ed8","#fff",["Persijo Jekardah"]],["Persijo Jekardah","PJK",76,"#dc2626","#fff",["Persip Bandeng"]],
+    ["Persebayar Suroboyo","PBS",75,"#15803d","#dcfce7",["Arema Singa Jaya"]],["Bali Dewata FC","BDF",75,"#b91c1c","#fef3c7",[]],
+    ["PSM Makassar Raya","PMR",74,"#991b1b","#fee2e2",[]],["Borneo Pesut FC","BPF",76,"#ea580c","#1e293b",[]],
+    ["Madura Laskar FC","MLF",73,"#dc2626","#fff",[]],["Arema Singa Jaya","ASJ",73,"#1e40af","#dbeafe",["Persebayar Suroboyo"]],
+    ["Dewa Bintang FC","DBF",75,"#ca8a04","#0f172a",[]],["PSS Sleman Elang","PSE",71,"#166534","#dcfce7",["Persis Solo Raya"]],
+    ["Persis Solo Raya","PSR",72,"#9f1239","#fff",["PSS Sleman Elang"]],["PSIS Mahesa","PMH",71,"#0284c7","#e0f2fe",[]],
+    ["Barito Rakit FC","BRF",70,"#eab308","#111",[]],["Persita Benteng","PTB",70,"#7e22ce","#fff",[]],
+    ["Persik Macan FC","PKM",71,"#6d28d9","#fef08a",[]],["Semen Minang FC","SMF",69,"#b91c1c","#fde047",[]],
+    ["Malut Rempah FC","MRF",72,"#7f1d1d","#fef9c3",[]],["PSBS Biak Timur","PBT",69,"#0369a1","#fff",[]]]},
+  {id:"eng",nm:"Liga Premis Inggris",fl:"🏴󠁧󠁢󠁥󠁮󠁧󠁿",cl:[
+    ["Manchestor Biru","MCB",89,"#38bdf8","#0f172a",["Manchestor Merana"]],["Arsenol Meriam","ARS",88,"#dc2626","#fff",["Totenhem Ayam"]],
+    ["Liperpul Bebek","LPB",88,"#b91c1c","#fff",["Manchestor Merana","Everton Toffee"]],["Chelse Biru","CHB",84,"#1d4ed8","#fff",["Arsenol Meriam"]],
+    ["Manchestor Merana","MCM",83,"#991b1b","#fef08a",["Manchestor Biru","Liperpul Bebek"]],["Totenhem Ayam","TOT",83,"#f8fafc","#0f172a",["Arsenol Meriam"]],
+    ["Nyukasel Hitam","NYK",82,"#1f2937","#fff",[]],["Aston Vilanya","ASV",82,"#7f1d1d","#7dd3fc",[]],
+    ["Brighton Camar","BGC",80,"#0284c7","#fff",[]],["West Hem Palu","WHP",79,"#7f1d1d","#38bdf8",[]],
+    ["Brentford Tawon","BRT",78,"#dc2626","#fef9c3",[]],["Fulham Sungai","FUL",78,"#e2e8f0","#111",[]],
+    ["Kristal Palas","KRP",78,"#1e3a8a","#dc2626",[]],["Wolverhampton Serigala","WLV",77,"#d97706","#111",[]],
+    ["Everton Toffee","EVE",77,"#1d4ed8","#fff",["Liperpul Bebek"]],["Nottingham Hutan","NFH",77,"#b91c1c","#fff",[]],
+    ["Bornemot Ceri","BMC",77,"#dc2626","#0f172a",[]],["Leisester Rubah","LEI",75,"#2563eb","#fef08a",[]],
+    ["Ipswik Traktor","IPS",74,"#1d4ed8","#fff",[]],["Sautempton Suci","SOU",74,"#ef4444","#fff",[]]]},
+  {id:"esp",nm:"Liga La Lagi",fl:"🇪🇸",cl:[
+    ["Riel Madrit","RMD",90,"#f8fafc","#1e293b",["Barselono FC","Atletiko Madrit"]],["Barselono FC","BRC",88,"#1e3a8a","#b91c1c",["Riel Madrit"]],
+    ["Atletiko Madrit","ATM",85,"#dc2626","#fff",["Riel Madrit"]],["Atetik Bilbo","ATB",82,"#b91c1c","#fff",["Riel Sosiedad"]],
+    ["Riel Sosiedad","RSO",81,"#0284c7","#fff",["Atetik Bilbo"]],["Betis Hijau","BTJ",80,"#15803d","#fff",["Sevila FC"]],
+    ["Villarel Kuning","VIL",80,"#eab308","#111",[]],["Girono FC","GIR",80,"#dc2626","#fff",[]],
+    ["Sevila FC","SEV",79,"#fff","#dc2626",["Betis Hijau"]],["Valensia Kelelawar","VAL",77,"#f97316","#111",[]],
+    ["Osasuno FC","OSA",77,"#991b1b","#1e3a8a",[]],["Selta Vigo","CEL",77,"#38bdf8","#0f172a",[]],
+    ["Rayo Petir","RAY",76,"#fff","#ef4444",[]],["Mallorka FC","MLL",76,"#b91c1c","#111",[]],
+    ["Getafe Biru","GET",75,"#1d4ed8","#fff",[]],["Alaves FC","ALV",75,"#1d4ed8","#fff",[]],
+    ["Las Palmas","LSP",75,"#eab308","#1d4ed8",[]],["Espanyol Biru","ESP",74,"#0284c7","#fff",["Barselono FC"]],
+    ["Leganes FC","LEG",74,"#1d4ed8","#fff",[]],["Valladolid Ungu","VLD",73,"#6d28d9","#fff",[]]]},
+  {id:"ita",nm:"Liga Seri Aja",fl:"🇮🇹",cl:[
+    ["Inter Mi Instan","IMI",87,"#1d4ed8","#0f172a",["AC Milenial","Jupentus Zebra"]],["AC Milenial","ACM",84,"#b91c1c","#0f172a",["Inter Mi Instan"]],
+    ["Jupentus Zebra","JPZ",84,"#f8fafc","#0f172a",["Inter Mi Instan","Torino Banteng"]],["Napoli Selatan","NAP",84,"#0ea5e9","#fff",[]],
+    ["Atalanto Biru","ATL",83,"#1e3a8a","#0f172a",[]],["AS Romo","ROM",81,"#991b1b","#fbbf24",["Lazio Elang"]],
+    ["Lazio Elang","LAZ",81,"#38bdf8","#0f172a",["AS Romo"]],["Fiorentino Ungu","FIO",80,"#6d28d9","#fff",[]],
+    ["Bologna Merah","BOL",79,"#991b1b","#1e3a8a",[]],["Torino Banteng","TOR",78,"#7f1d1d","#fff",["Jupentus Zebra"]],
+    ["Udinese Zebra","UDI",76,"#1f2937","#fff",[]],["Genoa Pelabuhan","GEN",76,"#991b1b","#1e3a8a",[]],
+    ["Monza Balap","MNZ",75,"#dc2626","#fff",[]],["Como Danau","CMO",75,"#1d4ed8","#fff",[]],
+    ["Parma Kuning","PAR",75,"#eab308","#1e3a8a",[]],["Verona FC","VER",74,"#1d4ed8","#fbbf24",[]],
+    ["Cagliari Pulau","CAG",74,"#991b1b","#1e3a8a",[]],["Empoli FC","EMP",74,"#0284c7","#fff",[]],
+    ["Lecce Selatan","LEC",73,"#eab308","#dc2626",[]],["Venezia Gondola","VEN",73,"#0f172a","#f97316",[]]]},
+  {id:"ger",nm:"Liga Bunderliga",fl:"🇩🇪",cl:[
+    ["Bayar Munchen","BMU",88,"#dc2626","#fff",["Borussia Dormun"]],["Bayer Leverkus","BLE",86,"#b91c1c","#0f172a",[]],
+    ["Borussia Dormun","BDM",84,"#eab308","#0f172a",["Bayar Munchen"]],["RB Leipsik","RBL",83,"#fff","#dc2626",[]],
+    ["VfB Stutgart","STG",81,"#fff","#dc2626",[]],["Eintrah Frankfurt","SGE",81,"#111","#dc2626",[]],
+    ["VfL Wolburg","WOB",78,"#16a34a","#fff",[]],["SC Fraiburg","SCF",78,"#1f2937","#dc2626",[]],
+    ["Borussia Gladbah","BMG",77,"#fff","#16a34a",[]],["TSG Hofenhaim","TSG",77,"#0284c7","#fff",[]],
+    ["SV Werder","SVW",76,"#15803d","#fff",[]],["Mainz 05","M05",76,"#dc2626","#fff",[]],
+    ["FC Augburg","FCA",75,"#fff","#15803d",[]],["Union Berlen","FCU",76,"#dc2626","#fff",[]],
+    ["FC Heidenhaim","FCH",75,"#dc2626","#1e3a8a",[]],["VfL Bohum","BOC",73,"#1d4ed8","#fff",[]],
+    ["St. Pauli","STP",74,"#78350f","#fff",[]],["Holstein Kil","KSV",73,"#1d4ed8","#dc2626",[]]]}
+];
+
+const STARS={
+  "Persip Bandeng":[["Marc Kloka","MID",78,31],["Ciro Alvesa","FWD",79,34],["David Silva KW","FWD",80,34],["Beckham Putro","MID",75,23]],
+  "Persijo Jekardah":[["Rizky Ridoan","DEF",78,24],["Witan Sulaim","FWD",75,25],["Gustavo Almeid","FWD",79,28]],
+  "Persebayar Suroboyo":[["Ernando Aryo","GK",77,24],["Malik Risald","FWD",75,29],["Francisco River","MID",78,30]],
+  "Dewa Bintang FC":[["Egy Maulana F","FWD",77,25],["Ricky Kambuay","MID",76,29],["Alexis Messid","MID",79,28]],
+  "Borneo Pesut FC":[["Nadeo Argaw","GK",76,28],["Stefano Lilipali","MID",77,35]],
+  "Persis Solo Raya":[["Ramadhan Sanant","FWD",76,23]],
+  "Malut Rempah FC":[["Yakob Sayuri","FWD",76,28],["Yance Sayuri","DEF",75,28]],
+  "Manchestor Biru":[["Erling Halan-Halan","FWD",92,25],["Kevin De Broine","MID",90,34],["Rodri Maestro","MID",91,29],["Phil Fodeno","MID",87,25]],
+  "Arsenol Meriam":[["Bukayo Sako","FWD",88,24],["Martin Odegard","MID",88,26],["Declan Nasi","MID",87,26],["William Salibo","DEF",87,24]],
+  "Liperpul Bebek":[["Mohamed Salih","FWD",90,33],["Virgil Van Dike","DEF",89,33],["Alisson Bek","GK",89,32]],
+  "Chelse Biru":[["Cole Palmar","MID",86,23],["Enzo Fernan","MID",83,24]],
+  "Manchestor Merana":[["Bruno Fernand","MID",87,30],["Heri Megwayer","DEF",79,32],["Antony Gasing","FWD",76,25],["Andre Onana KW","GK",82,29]],
+  "Riel Madrit":[["Kilian Mbepe","FWD",92,26],["Vinisius Jr KW","FWD",91,24],["Jude Belingem","MID",90,22],["Federico Valver","MID",88,26]],
+  "Barselono FC":[["Lamine Yamel","FWD",87,18],["Pedri Gonzalez","MID",87,22],["Gavi Petarung","MID",84,21],["Robert Lewando","FWD",88,36]],
+  "Inter Mi Instan":[["Lautaro Marti","FWD",88,27],["Nicolo Barel","MID",87,28]],
+  "AC Milenial":[["Rafael Leao","FWD",86,26],["Theo Hernand","DEF",86,27]],
+  "Jupentus Zebra":[["Dusan Vlahov","FWD",84,25]],
+  "Napoli Selatan":[["Victor Osimen","FWD",86,26]],
+  "Como Danau":[["Mees Hilgerz","DEF",77,24]],
+  "Bayar Munchen":[["Harry Kena","FWD",90,31],["Jamal Musialo","MID",88,22],["Manuel Neuyer","GK",86,39]],
+  "Bayer Leverkus":[["Florian Wirtz","MID",88,22]],
+  "Borussia Dormun":[["Serhou Guiras","FWD",84,29]]
+};
+const FREE_SEED=[
+  ["Bang Dodo KW","FWD",84,39],["Bang Mesi KW","FWD",85,37],["Marselino Perdana","MID",77,21],["Pratama Arjuna","DEF",75,24],
+  ["Asnawi Mangkujiwo","DEF",75,26],["Jaya Idzas","DEF",78,25],["Martin Paesa","GK",79,27],["Tom Haye Prof","MID",78,30],
+  ["Ragnar Oratmang","FWD",76,27],["Rafel Struik","FWD",75,22],["Justin Hubnerz","DEF",76,22],["Elkan Bagot","DEF",75,23],
+  ["Sandy Wels","DEF",76,30],["Ivar Jener","MID",75,21],["Nathan Tjoe","MID",75,23],["Calvin Verdon","DEF",77,28],
+  ["Kevin Dikz","DEF",78,28],["Ole Romeni","FWD",77,25],["Neyma Cidera","FWD",82,33],["Paul Pogb","MID",79,32]
+];
+const FID=["Bagus","Rizky","Daffa","Rama","Dimas","Fajar","Arif","Bima","Naufal","Reza","Gilang","Ilham","Yoga","Bayu","Surya","Tegar","Aditya","Farhan"];
+const LID=["Pratama","Saputra","Santoso","Wijaya","Nugroho","Kusuma","Hidayat","Ramadhan","Permana","Setiawan","Maulana","Firmansyah","Hartono","Wibowo"];
+const FEU=["Luka","Mateo","Marco","Enzo","Hugo","Leo","Theo","Noah","Julian","Oliver","Gabriel","Rafael","Diego","Bruno","Carlos","Adrian","Jonas"];
+const LEU=["Silva","Morales","Rossi","Bianchi","Muller","Schmidt","Laurent","Fernandez","Torres","Santos","Romero","Conti","Novak","Hansen","Vargas","Costa"];
+const HYPE_LB=["The Next Mesi Nusantara","Raja Skill TikTok","Wonderkid Rp 100M","Pewaris Tahta Striker","Maestro Passing 18 Thn","Bintang Viral YouTube"];
+const SPONSORS=[
+  {id:"s1",n:"Kopi Kapal Karam",i:"☕",wk:18,wb:8,tb:120,rep:0,cut:true},
+  {id:"s2",n:"Mie Indomi Instan Jaya",i:"🍜",wk:30,wb:14,tb:200,rep:25,cut:true},
+  {id:"s3",n:"Bank Bikin Kaya",i:"🏦",wk:48,wb:22,tb:320,rep:55,cut:true},
+  {id:"s4",n:"Air Mineral Sebening Kaca",i:"💧",wk:16,wb:7,tb:100,rep:0,cut:false},
+  {id:"s5",n:"Ojek Langit Express",i:"🛵",wk:28,wb:12,tb:180,rep:20,cut:true},
+  {id:"s6",n:"Susu Sapi Bahagia",i:"🥛",wk:20,wb:9,tb:130,rep:0,cut:false},
+  {id:"s7",n:"Smartphone Apel Gigit",i:"📱",wk:55,wb:25,tb:380,rep:65,cut:true},
+  {id:"s8",n:"Belanja Kilat 99%",i:"🛒",wk:34,wb:15,tb:230,rep:35,cut:true},
+  {id:"s9",n:"Cat Tembok Antiluntur",i:"🎨",wk:15,wb:6,tb:95,rep:0,cut:false},
+  {id:"s10",n:"Ban Bundar Super",i:"🛞",wk:26,wb:11,tb:165,rep:20,cut:false},
+  {id:"s11",n:"Teh Celup Mantap",i:"🍵",wk:17,wb:7,tb:110,rep:0,cut:false},
+  {id:"s12",n:"Maskapai Terbang Santuy",i:"✈️",wk:50,wb:24,tb:350,rep:60,cut:true}
+];
+const AGENTS=[
+  {id:"a1",n:"Mas Bambang Talent",av:"🧢",sp:"Lokal & Harga Bersahabat",fm:1.0,oc:12,rg:"idn"},
+  {id:"a2",n:"Bang Jorge Mendoz",av:"🕶️",sp:"Striker & Bintang Eropa",fm:1.25,oc:26,rg:"eu"},
+  {id:"a3",n:"Om Mino Raiolo Jr.",av:"💼",sp:"Wonderkid Mahal & Komisi Tinggi",fm:1.4,oc:34,rg:"eu"},
+  {id:"a4",n:"Koh Hendra Pro-Scout",av:"🔍",sp:"Permata Tersembunyi & Bek/Mid",fm:1.1,oc:18,rg:"mix"}
+];
+const INS=["@PabrisioRomano","@GosipNusantara1","@Dapid_Ornstain","@Bang_DiMarsio","@WarkopBolaGlobal"];
+const INJ=[
+  {n:"Cedera ACL Lutut Parah",mn:10,mx:16,c:45},
+  {n:"Sobek Hamstring",mn:4,mx:7,c:22},
+  {n:"Keseleo Engkel",mn:2,mx:4,c:12},
+  {n:"Cedera Bahu",mn:2,mx:5,c:15},
+  {n:"Ketarik Otot Betis",mn:1,mx:3,c:10}
+];
+
+function money(u,lgId){const l=lgId||(G?G.lg:"idn");const v=Math.round(u*10)/10;return l==="idn"?"Rp "+(v>=1?v.toFixed(v%1?1:0)+" M":Math.round(v*1000)+" Jt"):"€ "+v.toFixed(v%1?1:0)+" Jt";}
+function wage(u,lgId){const l=lgId||(G?G.lg:"idn");return l==="idn"?"Rp "+Math.max(1,Math.round(u))+" Jt/mgg":"€ "+Math.max(1,Math.round(u))+" Rb/mgg";}
+const getLg=id=>G.lgs.find(x=>x.id===id);
+const myLg=()=>getLg(G.lg);
+const getCl=id=>{for(const l of G.lgs){const c=l.cl.find(x=>x.id===id);if(c)return c;}return null;};
+const myCl=()=>getCl(G.cl);
+const findP=pid=>{for(const l of G.lgs)for(const c of l.cl){const p=c.pl.find(x=>x.id===pid);if(p)return{p,c,l};}const f=G.fa.find(x=>x.id===pid);return f?{p:f,c:null,l:null}:null;};
+const isDerby=(a,b)=>(a.rv||[]).includes(b.nm)||(b.rv||[]).includes(a.nm);
+
+function mkP(o){
+  const l=o.lg||"idn",ov=clp(Math.round(o.ov),58,94),ag=o.ag||rand(18,32),pt=o.pt||clp(ov+(ag<=21?rand(6,14):ag<=25?rand(2,7):rand(0,2)),ov,95);
+  let hy=null;if(o.fHy||(Math.random()<(o.hyC||.08)&&ag<=24)){const rl=Math.random()<.35;hy={lb:pick(HYPE_LB),m:+(rf(1.4,1.8).toFixed(2)),real:rl,mod:rl?rand(4,7):-rand(6,10)};}
+  let val=Math.max(.8,Math.pow(Math.max(1,(ov-55)/10),2.3)*1.15*(ag<=21?1.4:ag>=32?.6:1)*(hy?hy.m:1));val=Math.round(val*10)/10;
+  let wg=l==="idn"?Math.max(15,Math.round((ov-60)*8+rand(10,40))):Math.max(20,Math.round(Math.pow(Math.max(1,ov-62),1.4)*4.5+rand(5,20)));
+  if(hy)wg=Math.round(wg*hy.m);
+  return{id:uid("p"),nm:o.nm||(l==="idn"?pick(FID)+" "+pick(LID):pick(FEU)+" "+pick(LEU)),pos:o.pos||pick(["GK","DEF","DEF","MID","MID","FWD"]),ag,ov,pt,
+    st:rand(88,100),mo:rand(74,92),g:0,a:0,yc:0,rc:0,sus:0,inj:0,injN:"",injC:0,val,wg,cy:o.free?0:(o.cy||rand(1,4)),
+    rcVal:Math.round(val*rf(1.45,2.1)*10)/10,role:ov>=82?"Bintang Utama":ov>=74?"Pemain Inti":ag<=20?"Prospek":"Rotasi",
+    sc:!!o.sc,hy,wk:ag<=20&&pt>=ov+8,agn:pick(AGENTS).n,xi:false};
+}
+function autoXI(c){
+  c.pl.forEach(p=>p.xi=false);const av=c.pl.filter(p=>!p.inj&&!p.sus),pool=av.length>=11?av:c.pl,ch=new Set();
+  const pb=(pos,n)=>{const cs=pool.filter(p=>p.pos===pos&&!ch.has(p.id)).sort((a,b)=>b.ov*(.6+b.st/250)-a.ov*(.6+a.st/250));for(let i=0;i<Math.min(n,cs.length);i++){cs[i].xi=true;ch.add(cs[i].id);}};
+  pb("GK",1);pb("DEF",4);pb("MID",3);pb("FWD",3);
+  pool.filter(p=>!ch.has(p.id)).sort((a,b)=>b.ov-a.ov).forEach(p=>{if(ch.size<11){p.xi=true;ch.add(p.id);}});
+}
+function genFix(cl){
+  const a=cl.map(c=>c.id),n=a.length,r1=[];
+  for(let r=0;r<n-1;r++){const ms=[];for(let i=0;i<n/2;i++){const h=a[i],aw=a[n-1-i];ms.push(r%2?{h:aw,a:h,hs:null,as:null,pl:false}:{h,a:aw,hs:null,as:null,pl:false});}r1.push(ms);a.splice(1,0,a.pop());}
+  return r1.concat(r1.map(ms=>ms.map(m=>({h:m.a,a:m.h,hs:null,as:null,pl:false}))));
+}
+function save(){if(!G)return;try{localStorage.setItem(KEY,JSON.stringify(G));}catch(e){}}
+function loadRaw(){try{const s=localStorage.getItem(KEY);if(!s)return null;const o=JSON.parse(s);return o&&o.lgs&&o.cl?o:null;}catch(e){return null;}}
+function hardReset(){try{localStorage.removeItem(KEY);}catch(e){}location.reload();}
+
+function buildState(mgr,lgId,clId,diff,drama){
+  const lgs=LGS.map(ld=>{
+    const cl=ld.cl.map((cd,i)=>{
+      const [nm,ab,ov,c1,c2,rv]=cd,pl=[];
+      (STARS[nm]||[]).forEach(s=>pl.push(mkP({nm:s[0],pos:s[1],ov:s[2],ag:s[3],lg:ld.id,hyC:s[3]<=23?.14:.02})));
+      const w={GK:2,DEF:6,MID:5,FWD:5};
+      for(const k of Object.keys(w))while(pl.filter(p=>p.pos===k).length<w[k])pl.push(mkP({pos:k,ov:ov+rand(-6,3),lg:ld.id}));
+      const obj={id:ld.id+"_"+i,lg:ld.id,nm,ab,bOv:ov,c1,c2,rv:rv||[],bud:Math.max(25,Math.round((ov-(ld.id==="idn"?64:68))*8+40)),pl,
+        p:0,w:0,d:0,l:0,gf:0,ga:0,pts:0,ded:0,rep:clp((ov-66)*4,15,95),mood:74,ban:0,ws:0,ls:0};
+      autoXI(obj);return obj;
+    });
+    return{id:ld.id,nm:ld.nm,fl:ld.fl,cl,fx:genFix(cl)};
+  });
+  const fa=FREE_SEED.map(s=>mkP({nm:s[0],pos:s[1],ov:s[2],ag:s[3],lg:lgId,free:true,hyC:s[3]<=23?.22:.04}));
+  const sl=lgs.find(x=>x.id===lgId)||lgs[0],sc=sl.cl.find(x=>x.id===clId)||sl.cl[0];
+  sc.pl.forEach(p=>p.sc=true);
+  const rk=sl.cl.slice().sort((a,b)=>b.bOv-a.bOv).findIndex(x=>x.id===sc.id)+1;
+  const tgt=rk<=2?2:rk<=5?5:rk<=9?9:14;
+  G={v:"v14",sfx:true,mgr:mgr||"Coach Nusantara",lg:sl.id,cl:sc.id,ss:1,wk:1,diff,drama,lgs,fa,
+    trust:70,tgtPos:tgt,spons:[],shows:[],rumors:[],offers:[],trp:[],news:[],
+    wa:[],ig:[],tt:[],xp:[],un:{wa:2,ig:1,tt:1,x:2},fp:0,mafA:0,mafR:0,kom:0,scnd:0,jrs:0,
+    pol:false,psy:0,crBan:false,ycd:0,ssEnd:false,lastWin:false,curSub:null};
+  seedSocial();refAgents();genRumors(3);save();
+}
+
+function seedSocial(){
+  const c=myCl();
+  pushWA("bos","Pak Bos Direksi",`Selamat datang ${G.mgr}! Target musim ini: Finis ${G.tgtPos} besar. Budget sudah cair, silakan atur transfer & kontrak!`);
+  pushWA("ast","Asisten Pelatih",`Skuad ${c.nm} siap latihan! Cek pemain yang labelnya HYPE MEDIA sebelum beli mahal ya Coach.`);
+  pushIG(c.nm,`Selamat datang Coach ${G.mgr} di ${c.nm}! Era baru dimulai 🔥⚽`,c.c1,"🎉");
+  pushTT("@InfoBolaWarkop",`RESMI! ${G.mgr} melatih ${c.nm}. Kira-kira juara atau dipecat nih? 😂`,["Auto juara sih!","Tunggu kena sidang komdis 😂","Jangan beli striker konten TikTok coach!"]);
+  pushX("@PabrisioRomano",`RESMI: ${G.mgr} ditunjuk sebagai manajer baru ${c.nm}. Kontrak jangka panjang siap jalan. SINI KITA PERGI! 🚨✅`);
+}
+
+/* SOCIAL & DYNAMIC ISLAND */
+function pushIsl(txt){const el=$("isl");if(!el)return;el.textContent=txt;el.classList.add("exp");setTimeout(()=>{el.classList.remove("exp");el.textContent="● Soccer OS";},3200);}
+function pushWA(id,nm,tx,act=null){let ch=G.wa.find(x=>x.id===id);if(!ch){ch={id,nm,ms:[]};G.wa.unshift(ch);}ch.ms.push({fr:"in",tx,wk:G.wk,act});G.un.wa++;pushIsl("💬 "+nm+": "+tx.slice(0,22));}
+function pushIG(au,cp,col,ico){G.ig.unshift({id:uid("ig"),au,cp,col:col||"#10b981",ico:ico||"⚽",lk:rand(120,4800),ld:false,wk:G.wk});if(G.ig.length>18)G.ig.pop();G.un.ig++;}
+function pushTT(au,cp,cm){G.tt.unshift({id:uid("tt"),au,cp,cm:cm||["Mantap coach!","Gacor banget!"],lk:rand(400,25000),wk:G.wk});if(G.tt.length>18)G.tt.pop();G.un.tt++;}
+function pushX(h,tx){G.xp.unshift({id:uid("x"),h,tx,rt:rand(50,3500),wk:G.wk});if(G.xp.length>24)G.xp.pop();G.un.x++;pushIsl("𝕏 "+h);}
+function addNews(tx){G.news.unshift({wk:G.wk,tx});if(G.news.length>20)G.news.pop();}
+
+/* AGENTS & RUMORS */
+function refAgents(){
+  G.shows=AGENTS.map(ag=>{
+    const reg=ag.rg==="mix"?pick(["idn","eu"]):ag.rg;
+    const pl=[];for(let i=0;i<2;i++)pl.push(mkP({lg:reg==="idn"?"idn":"eng",ag:rand(16,20),ov:rand(reg==="idn"?66:70,reg==="idn"?76:81),hyC:.35,wk:true}));
+    return{ag:ag.id,pl};
+  });
+}
+function genRumors(n=2){
+  for(let i=0;i<n;i++){
+    const lg=pick(G.lgs),c=pick(lg.cl),p=pick(c.pl);if(c.id===G.cl)continue;
+    const dst=pick(lg.cl.filter(x=>x.id!==c.id));
+    if(G.rumors.some(r=>r.pid===p.id))continue;
+    G.rumors.unshift({id:uid("rm"),pid:p.id,pnm:p.nm,pov:p.ov,from:c.nm,to:dst.nm,lg:lg.id,fee:p.val,stg:rand(1,2),h:pick(INS),done:false});
+  }
+  if(G.rumors.length>8)G.rumors.length=8;
+}
+function advanceRumors(){
+  G.rumors.forEach(r=>{
+    if(r.done)return;
+    if(Math.random()<.55){r.stg++;if(r.stg===3)pushX(r.h,`UPDATE: ${r.pnm} (${r.from}) sepakat personal terms dengan ${r.to}!`);
+      if(r.stg>=4){r.done=true;if(Math.random()<.72){pushX("@PabrisioRomano",`${r.pnm} ke ${r.to} selesai seharga ${money(r.fee,r.lg)}. SINI KITA PERGI! 🚨✅`);}else{pushX(r.h,`BATAL! Transfer ${r.pnm} ke ${r.to} kolaps di menit akhir! ❌`);}}}
+  });
+  G.rumors=G.rumors.filter(r=>!r.done||Math.random()<.35);
+  if(G.rumors.length<4)genRumors(2);
+  // Random incoming offer for user player
+  if(Math.random()<.28&&G.offers.length<3){
+    const mc=myCl(),p=pick(mc.pl.filter(x=>!x.inj));const buy=pick(myLg().cl.filter(x=>x.id!==mc.id));
+    if(p&&buy&&!G.offers.some(o=>o.pid===p.id)){
+      const bid=Math.round(p.val*rf(.92,1.28)*10)/10;
+      G.offers.push({id:uid("of"),pid:p.id,pnm:p.nm,pov:p.ov,buyer:buy.nm,bid});
+      pushX("@PabrisioRomano",`TAWARAN MASUK: ${buy.nm} menawar ${p.nm} senilai ${money(bid)}.`);
+      pushWA("agn","Agen Pemain",`Coach, ${buy.nm} tertarik boyong ${p.nm} (${money(bid)}). Cek tab Transfer!`);
+    }
+  }
+  // Agent WA pitch
+  if(Math.random()<.25){const ag=pick(AGENTS);pushWA("agn",ag.n,`Halo Coach! Ada wonderkid baru di etalase saya. Cek tab Agen sebelum dibajak rival!`);}
+}
+
+/* HELPERS FOR EFFECTIVE OVR */
+function effPlayer(p){
+  let v=p.ov*(0.72+(p.st/100)*0.28);
+  if(p.mo<60)v-=2;if(p.hy&&p.hy.real===false&&p.sc)v+=Math.round(p.hy.mod*.5);
+  if(p.hy&&p.hy.real===false&&!p.sc)v-=3;
+  if(p.hy&&p.hy.real===true)v+=2;
+  return v;
+}
+function clubOvr(c){
+  const xi=c.pl.filter(p=>p.xi);const list=xi.length?xi:c.pl.slice(0,11);
+  return list.reduce((s,p)=>s+effPlayer(p),0)/Math.max(1,list.length);
+}
+function getTable(lg){
+  return lg.cl.slice().sort((a,b)=>(b.pts-b.ded)-(a.pts-a.ded)||(b.gf-b.ga)-(a.gf-a.ga)||b.gf-a.gf);
+}
+function getFixThisWeek(lg){
+  if(G.wk<1||G.wk>lg.fx.length)return[];
+  return lg.fx[G.wk-1];
+}
+function myNextMatch(){
+  const ms=getFixThisWeek(myLg());
+  return ms.find(m=>m.h===G.cl||m.a===G.cl)||null;
+}
+
+/* QUICK SIM ENGINE (NO LIVE-ONLY EVENTS!) */
+function simResult(h,a,isUserMatch,uTac="balanced"){
+  const df=DIFF[G.diff];let hO=clubOvr(h)+df.hm,aO=clubOvr(a);
+  let hM=1,aM=1;
+  if(isUserMatch){
+    const uH=h.id===G.cl;
+    if(uH){hO+=df.uO+G.psy;aO+=df.aO;hM*=df.uG;aM*=df.aG;if(G.crBan)hO-=2;if(df.stk&&h.ws>=3)aO+=3;}
+    else{aO+=df.uO+G.psy-df.aw;hO+=df.aO;aM*=df.uG;hM*=df.aG;if(G.crBan)aO-=2;if(df.stk&&a.ws>=3)hO+=3;}
+    if(uTac==="attack"){if(uH){hM*=1.18;aM*=1.15;}else{aM*=1.18;hM*=1.15;}}
+    if(uTac==="parkir"){if(uH){hM*=.75;aM*=.72;}else{aM*=.75;hM*=.72;}}
+    if(uTac==="tikitaka"){if(uH)hO+=1.5;else aO+=1.5;}
+    if(uTac==="utang"){if(uH){hM*=1.25;aM*=1.25;}else{aM*=1.25;hM*=1.25;}}
+    if(Math.random()<df.gkF){if(uH)hM*=.6;else aM*=.6;}
+  }
+  const d=(hO-aO)/12;
+  let hs=Math.max(0,Math.round(rf(0,2.4)+Math.max(-.8,d*.9))*hM);
+  let as=Math.max(0,Math.round(rf(0,2.1)+Math.max(-.8,-d*.9))*aM);
+  hs=clp(Math.round(hs+(Math.random()<.35?1:0)-(Math.random()<.25?1:0)),0,6);
+  as=clp(Math.round(as+(Math.random()<.35?1:0)-(Math.random()<.25?1:0)),0,6);
+  return{hs,as};
+}
+function applyMatch(m,hs,as,lg){
+  const h=getCl(m.h),a=getCl(m.a);if(!h||!a||m.pl)return;
+  m.hs=hs;m.as=as;m.pl=true;
+  h.p++;a.p++;h.gf+=hs;h.ga+=as;a.gf+=as;a.ga+=hs;
+  if(hs>as){h.w++;h.pts+=3;h.ws++;h.ls=0;a.l++;a.ls++;a.ws=0;}
+  else if(as>hs){a.w++;a.pts+=3;a.ws++;a.ls=0;h.l++;h.ls++;h.ws=0;}
+  else{h.d++;a.d++;h.pts++;a.pts++;h.ws=0;a.ws=0;h.ls=0;a.ls=0;}
+  const giveGA=(cl,g)=>{for(let i=0;i<g;i++){const pool=cl.pl.filter(p=>p.xi&&p.pos!=="GK");const sc=pick(pool.length?pool:cl.pl);sc.g++;if(Math.random()<.7){const asr=pick(cl.pl.filter(x=>x.id!==sc.id));if(asr)asr.a++;}}};
+  giveGA(h,hs);giveGA(a,as);
+}
+function simOtherMatches(skipUser=false){
+  for(const lg of G.lgs){
+    for(const m of getFixThisWeek(lg)){
+      if(m.pl)continue;
+      if(skipUser&&(m.h===G.cl||m.a===G.cl))continue;
+      const r=simResult(getCl(m.h),getCl(m.a),false);
+      applyMatch(m,r.hs,r.as,lg);
+    }
+  }
+}
+
+/* WEEKLY TICK */
+function finishWeek(userRes,uH,uOpp,wasLive=false){
+  const mc=myCl(),df=DIFF[G.diff];
+  // Wages & sponsors
+  const wkWage=mc.pl.reduce((s,p)=>s+p.wg,0)/1000;
+  let spInc=0;G.spons.forEach(sid=>{const s=SPONSORS.find(x=>x.id===sid);if(s){spInc+=s.wk/100;if(userRes.win)spInc+=s.wb/100;}});
+  mc.budget=Math.round((mc.budget+spInc-wkWage+(G.lastWin?0.8:0.2))*10)/10;
+  // Stamina/injury/suspension recovery
+  mc.pl.forEach(p=>{
+    if(p.xi)p.st=clp(Math.round(p.st-rand(7,12)*df.st),35,100);
+    else p.st=clp(p.st+16,50,100);
+    if(p.inj>0){p.inj--;if(!p.inj){p.injN="";pushWA("doc","Dokter Tim",`${p.nm} sudah sembuh total & siap latihan! 💪`);}}
+    if(p.sus>0)p.sus--;
+  });
+  // Random injury (including ACL!)
+  if(Math.random()<(G.drama==="chaos"?.3:.17)){
+    const t=pick(mc.pl.filter(p=>p.xi&&!p.inj));
+    if(t){const ij=Math.random()<.2?INJ[0]:pick(INJ.slice(1));t.inj=rand(ij.mn,ij.mx);t.injN=ij.n;t.injC=ij.c;t.xi=false;autoXI(mc);
+      addNews(`🏥 ${t.nm} mengalami ${ij.n} (${t.inj} pekan).`);
+      pushWA("doc","Dokter Tim",`Coach, kabar buruk: ${t.nm} kena ${ij.n}, absen ${t.inj} pekan! Bisa pakai Terapi Dokter di tab Skuad.`);
+      if(ij.n.includes("ACL"))pushIG("Media Bola",`${t.nm} divonis ${ij.n}! Cepat sembuh 🙏`,"#dc2626","🏥");}
+  }
+  // Trust update
+  if(userRes.win){G.trust=clp(G.trust+Math.round(4*df.bf),0,100);mc.mood=clp(mc.mood+6,0,100);G.lastWin=true;}
+  else if(userRes.draw){G.trust=clp(G.trust+1,0,100);G.lastWin=false;}
+  else{G.trust=clp(G.trust-Math.round(5/df.bf),0,100);mc.mood=clp(mc.mood-8,0,100);G.lastWin=false;}
+  // Hype roast / praise
+  const hyp=mc.pl.find(p=>p.hy&&p.xi);
+  if(hyp&&!hyp.sc&&Math.random()<.35){
+    if(!hyp.hy.real)pushTT("@BolaRoasting",`${hyp.nm} (${hyp.hy.lb}) main kayak lagi syuting iklan doang 😂 #Flop`,["Balikin ke penjualnya!","Gaji gede doang!","Coach kena prank media 😂"]);
+    else pushTT("@ScoutJenius",`${hyp.nm} ternyata BENERAN GACOR! Bukan hype doang 🔥`,["Harga auto naik 2x lipat!","Permanenkan!"]);
+  }
+  // Reset one-week buffs
+  G.psy=0;G.crBan=false;G.pol=false;if(mc.ban>0)mc.ban--;if(G.ycd>0)G.ycd--;
+  // Random events trigger
+  maybePostMatchEvent(userRes,uOpp,wasLive);
+  // Advance week & rumors
+  if(G.wk%4===0)refAgents();
+  advanceRumors();
+  G.wk++;
+  autoXI(mc);
+  if(G.trust<15){showFired();save();return;}
+  if(G.wk>myLg().fx.length){endSeason();return;}
+  save();renderAll();
+}
+
+function quickSim(){
+  const m=myNextMatch();if(!m){endSeason();return;}
+  if(Math.random()<(G.drama==="chaos"?.1:.04)&&!G.postponed){
+    addNews("🌧️ Cuaca ekstrem! Laga ditunda sementara, jadwal tetap dipadatkan.");
+    toast("🌧️ Laga sempat ditunda cuaca ekstrem!","or");
+  }
+  const r=simResult(getCl(m.h),getCl(m.a),true, $("htac")?$("htac").value:"balanced");
+  applyMatch(m,r.hs,r.as,myLg());
+  simOtherMatches(true);
+  const uH=m.h===G.cl,my=uH?r.hs:r.as,op=uH?r.as:r.hs,opp=getCl(uH?m.a:m.h);
+  addNews(`⚽ Hasil Pekan ${G.wk}: ${getCl(m.h).nm} ${r.hs}-${r.as} ${getCl(m.a).nm}`);
+  toast(`Hasil: ${my} - ${op} vs ${opp.nm}`,my>op?"":my<op?"rd":"or");
+  finishWeek({win:my>op,draw:my===op,my,op,derby:isDerby(myCl(),opp)},uH,opp,false);
+}
+
+/* ---------- ZERO-FLICKER 60FPS LIVE MATCH ENGINE ---------- */
+function startLive(){
+  const m=myNextMatch();if(!m){endSeason();return;}
+  const h=getCl(m.h),a=getCl(m.a),uH=m.h===G.cl,dby=isDerby(h,a);
+  if(dby&&Math.random()<.55){G.pol=true;toast("🚓 Polisi & Rantis Barakuda menjaga ketat stadion!");}
+  const rain=Math.random()<.28;
+  const dots=[];
+  for(let i=0;i<11;i++){
+    dots.push({side:0,x:i===0?38:110+(i%3)*70+rand(-20,20),y:i===0?180:50+(i*27)%260,bx:i===0?38:110+(i%3)*70,by:i===0?180:50+(i*27)%260,vx:0,vy:0});
+    dots.push({side:1,x:i===0?602:530-(i%3)*70+rand(-20,20),y:i===0?180:50+(i*27)%260,bx:i===0?602:530-(i%3)*70,by:i===0?180:50+(i*27)%260,vx:0,vy:0});
+  }
+  const drops=rain?Array.from({length:55},()=>({x:rand(0,640),y:rand(0,360),sp:rf(4,8)})):[];
+  LM={m,h,a,uH,dby,rain,drops,dots,ball:{x:320,y:180,vx:2,vy:1.2},min:0,hs:0,as:0,hRc:0,aRc:0,hSh:0,aSh:0,hSo:0,aSo:0,hFl:0,aFl:0,poss:50,spd:2,paused:false,done:false,subs:5,tac:"balanced",evDone:new Set(),aiCh:new Set(),lastSec:-1,flash:0,feed:[]};
+  $("lhc").textContent=h.ab;$("lhc").style.background=h.c1;$("lhc").style.color=h.c2;$("lhn").textContent=h.nm;
+  $("lac").textContent=a.ab;$("lac").style.background=a.c1;$("lac").style.color=a.c2;$("lan").textContent=a.nm;
+  $("lhcr").textContent="";$("lacr").textContent="";$("lsc").textContent="0 - 0";$("lmn").textContent="0'";
+  $("lwt").textContent=rain?"🌧️ Hujan Deras":"☀️ Cerah";$("laib").classList.add("hidden");
+  $("lfd").innerHTML="";$("lft").innerHTML="";$("lsub").textContent="🔄 Sub (5)";$("lps").textContent="⏸️ Jeda";
+  $("lmod").classList.remove("hidden");SFX.wh();
+  addFeed(0,`Kick-off ${h.nm} vs ${a.nm}${dby?" (🔥 DERBI PANAS!)":""}`);
+  setSpd(2);
+  let prev=performance.now();
+  const loop=now=>{
+    const dt=Math.min(.05,(now-prev)/1000);prev=now;
+    if(!LM)return;
+    if(!LM.paused&&!LM.done)stepMatch(dt);
+    drawPitch();
+    rafId=requestAnimationFrame(loop);
+  };
+  cancelAnimationFrame(rafId);rafId=requestAnimationFrame(loop);
+}
+function addFeed(mn,tx){
+  if(!LM)return;LM.feed.unshift({mn,tx});
+  const el=$("lfd");if(el){const d=document.createElement("div");d.className="fi";d.innerHTML=`<span class="gd b" style="min-width:26px">${mn}'</span><span>${esc(tx)}</span>`;el.prepend(d);}
+}
+function setSpd(s){if(!LM)return;LM.spd=s;[1,2,4].forEach(x=>$("lsp"+x).classList.toggle("bp",x===s));}
+function togglePause(){if(!LM)return;LM.paused=!LM.paused;$("lps").textContent=LM.paused?"▶️ Lanjut":"⏸️ Jeda";}
+function chTac(t){if(!LM)return;LM.tac=t;addFeed(Math.floor(LM.min),`Taktik diubah ke: ${t.toUpperCase()}`);}
+function stepMatch(dt){
+  LM.min+=dt*(LM.spd*1.45);
+  const cm=Math.floor(LM.min);
+  // Move ball & dots
+  const b=LM.ball;b.x+=b.vx*(LM.spd*.85);b.y+=b.vy*(LM.spd*.85);
+  if(b.x<28||b.x>612)b.vx*=-1;if(b.y<22||b.y>338)b.vy*=-1;
+  if(Math.random()<.04){b.vx=rf(-3.5,3.5);b.vy=rf(-2.6,2.6);}
+  for(const p of LM.dots){
+    const tx=p.bx+(b.x-320)*.22,ty=p.by+(b.y-180)*.18;
+    p.x+=(tx-p.x)*.05;p.y+=(ty-p.y)*.05;
+  }
+  if(LM.rain)for(const d of LM.drops){d.y+=d.sp;d.x-=1.4;if(d.y>360){d.y=-6;d.x=rand(0,660);}}
+  if(LM.flash>0){LM.flash-=dt;if(LM.flash<=0)$("gfl").classList.remove("show");}
+  // Update integer minute once per game-minute (ZERO FLICKER!)
+  if(cm!==LM.lastSec&&cm<=90){
+    LM.lastSec=cm;$("lmn").textContent=cm+"'";
+    const df=DIFF[G.diff];
+    let hO=clubOvr(LM.h)+df.hm-LM.hRc*4,aO=clubOvr(LM.a)-LM.aRc*4;
+    if(LM.uH){hO+=df.uO+G.psy;aO+=df.aO;}else{aO+=df.uO+G.psy-df.aw;hO+=df.aO;}
+    const mH=(LM.uH?df.uG:df.aG)*(LM.tac==="attack"?1.15:LM.tac==="parkir"?.72:1);
+    const mA=(LM.uH?df.aG:df.uG)*(LM.tac==="attack"?1.15:LM.tac==="parkir"?.72:1);
+    // AI Adaptive Tactics
+    if(cm===35||cm===60||cm===75){
+      if(!LM.aiCh.has(cm)){LM.aiCh.add(cm);const aiWin=LM.uH?LM.as>LM.hs:LM.hs>LM.as;const msg=aiWin?"🛡️ AI mengaktifkan Parkir Bus!":df.cnt?"⚡ AI membaca taktikmu (Counter-Tactic)!":"🔄 AI melakukan pergantian pemain!";$("laib").textContent=msg;$("laib").classList.remove("hidden");addFeed(cm,msg);}
+    }
+    // Shots & Goals
+    const hp=clp(.017*(hO/Math.max(40,aO))*mH,.006,.055);
+    const ap=clp(.017*(aO/Math.max(40,hO))*mA,.006,.055);
+    if(Math.random()<hp){LM.hSh++;if(Math.random()<.42){LM.hSo++;if(Math.random()<.36){LM.hs++;SFX.gl();b.x=612;b.y=180;LM.flash=1.1;$("gfl").textContent="⚽ GOL "+LM.h.ab+"!";$("gfl").classList.add("show");$("lsc").textContent=LM.hs+" - "+LM.as;addFeed(cm,`GOOOLL! ${pick(LM.h.pl.filter(p=>p.pos!=="GK")).nm} mencetak gol untuk ${LM.h.nm}!`);}}}
+    if(Math.random()<ap){LM.aSh++;if(Math.random()<.42){LM.aSo++;if(Math.random()<.36){LM.as++;SFX.gl();b.x=28;b.y=180;LM.flash=1.1;$("gfl").textContent="⚽ GOL "+LM.a.ab+"!";$("gfl").classList.add("show");$("lsc").textContent=LM.hs+" - "+LM.as;addFeed(cm,`GOOOLL! ${pick(LM.a.pl.filter(p=>p.pos!=="GK")).nm} membobol gawang ${LM.h.nm}!`);}}}
+    if(Math.random()<.05){if(Math.random()<.5)LM.hFl++;else LM.aFl++;}
+    LM.poss=clp(Math.round(50+(hO-aO)*1.4+rand(-4,4)),30,72);
+    $("lpst").textContent=LM.poss+"% - "+(100-LM.poss)+"%";
+    $("lsht").textContent=LM.hSh+" - "+LM.aSh;$("lsot").textContent=LM.hSo+" - "+LM.aSo;$("lfls").textContent=LM.hFl+" - "+LM.aFl;
+    // LIVE-ONLY CHAOS EVENTS!
+    const chM=G.drama==="chaos"?1.6:1;
+    if(cm===28&&!LM.evDone.has("protest")&&Math.random()<.28*chM){LM.evDone.add("protest");triggerLiveEvent("protest",cm);}
+    else if(cm===48&&!LM.evDone.has("fight")&&Math.random()<.22*chM){LM.evDone.add("fight");triggerLiveEvent("fight",cm);}
+    else if(cm===71&&!LM.evDone.has("riot")&&Math.random()<(LM.dby?.38:.14)*chM){LM.evDone.add("riot");triggerLiveEvent("riot",cm);}
+    else if(cm===82&&!LM.evDone.has("ref")&&Math.random()<.22*chM){LM.evDone.add("ref");triggerLiveEvent("ref",cm);}
+  }
+  if(LM.min>=90&&!LM.done){
+    LM.done=true;SFX.wh();$("lmn").textContent="FT";
+    addFeed(90,`Peluit panjang! Skor akhir ${LM.h.nm} ${LM.hs} - ${LM.as} ${LM.a.nm}`);
+    $("lft").innerHTML=`<button class="btn bp" onclick="closeLive()">✅ Lanjutkan &amp; Proses Pekan</button>`;
+  }
+}
+function drawPitch(){
+  const cv=$("mcv");if(!cv||!LM)return;const x=cv.getContext("2d");
+  x.fillStyle="#14532d";x.fillRect(0,0,640,360);
+  x.fillStyle="#166534";for(let i=0;i<10;i+=2)x.fillRect(i*64,0,64,360);
+  x.strokeStyle="rgba(255,255,255,.55)";x.lineWidth=2;
+  x.strokeRect(20,16,600,328);x.beginPath();x.moveTo(320,16);x.lineTo(320,344);x.stroke();
+  x.beginPath();x.arc(320,180,44,0,Math.PI*2);x.stroke();
+  x.strokeRect(20,95,85,170);x.strokeRect(535,95,85,170);
+  x.fillStyle="rgba(255,255,255,.9)";x.fillRect(10,145,10,70);x.fillRect(620,145,10,70);
+  for(const p of LM.dots){x.beginPath();x.arc(p.x,p.y,7.5,0,Math.PI*2);x.fillStyle=p.side===0?LM.h.c1:LM.a.c1;x.fill();x.strokeStyle=p.side===0?LM.h.c2:LM.a.c2;x.lineWidth=2;x.stroke();}
+  x.beginPath();x.arc(LM.ball.x,LM.ball.y,4.8,0,Math.PI*2);x.fillStyle="#fff";x.fill();x.strokeStyle="#000";x.lineWidth=1;x.stroke();
+  if(LM.rain){x.strokeStyle="rgba(186,230,253,.45)";x.lineWidth=1;x.beginPath();for(const d of LM.drops){x.moveTo(d.x,d.y);x.lineTo(d.x-3,d.y+10);}x.stroke();}
+}
+function openSubs(){
+  if(!LM||LM.done||LM.subs<=0){toast("Jatah pergantian habis!","or");return;}
+  LM.paused=true;const mc=myCl(),xi=mc.pl.filter(p=>p.xi),bn=mc.pl.filter(p=>!p.xi&&!p.inj&&!p.sus);
+  showModal(`<div class="mt"><span>🔄 Pergantian Pemain (Sisa ${LM.subs})</span><button class="btn bgh bxs" onclick="closeModal();LM.paused=false">✕</button></div>
+    <div class="xs mu mb1">Keluar (Starting XI)</div><select id="sout" class="sel mb2">${xi.map(p=>`<option value="${p.id}">${esc(p.nm)} (${p.pos} • OVR ${p.ov} • Stm ${p.st}%)</option>`).join("")}</select>
+    <div class="xs mu mb1">Masuk (Bangku Cadangan)</div><select id="sin" class="sel mb3">${bn.map(p=>`<option value="${p.id}">${esc(p.nm)} (${p.pos} • OVR ${p.ov} • Stm ${p.st}%)</option>`).join("")}</select>
+    <button class="btn bp w100" onclick="doSub()">✅ Lakukan Pergantian</button>`);
+}
+function doSub(){
+  const o=$("sout").value,i=$("sin").value,mc=myCl();
+  const po=mc.pl.find(x=>x.id===o),pi=mc.pl.find(x=>x.id===i);
+  if(po&&pi){po.xi=false;pi.xi=true;LM.subs--;$("lsub").textContent=`🔄 Sub (${LM.subs})`;addFeed(Math.floor(LM.min),`🔄 ${pi.nm} masuk menggantikan ${po.nm}.`);}
+  closeModal();LM.paused=false;
+}
+function triggerLiveEvent(type,cm){
+  LM.paused=true;SFX.cd();
+  let t="",d="",opts=[];
+  if(type==="protest"){t="📢 Protes ke Wasit (Live!)";d="Keputusan wasit memicu emosi pemain & bench di menit "+cm+"'. Apa reaksimu?";
+    opts=[["Protes Keras (+4 OVR, risiko kartu merah)",()=>{if(Math.random()<.45){G.crBan=true;addFeed(cm,"🟥 Pelatih kena kartu merah!");}else addFeed(cm,"🔥 Protes keras memompa semangat tim!");closeModal();LM.paused=false;}],
+      ["Minta Kapten Cek VAR (35% batal)",()=>{if(Math.random()<.35){if(LM.uH)LM.hs++;else LM.as++;$("lsc").textContent=LM.hs+" - "+LM.as;addFeed(cm,"📺 VAR mengesahkan gol timmu!");}else addFeed(cm,"📺 VAR menolak protes.");closeModal();LM.paused=false;}],
+      ["Tahan Emosi",()=>{G.trust=clp(G.trust+2,0,100);addFeed(cm,"Pelatih tetap tenang di pinggir lapangan.");closeModal();LM.paused=false;}]];}
+  else if(type==="fight"){t="🥊 Pemain Berantem di Lapangan!";d="Pemain kita saling dorong dengan gelandang lawan di depan tribun!";
+    opts=[["Lerai Cepat",()=>{addFeed(cm,"Kapten & pelatih cepat melerai keributan.");closeModal();LM.paused=false;}],
+      ["Bela Pemain",()=>{G.trust=clp(G.trust-2,0,100);myCl().mood=clp(myCl().mood+8,0,100);pushX("@GosipNusantara1","Pelatih pasang badan saat keributan pecah!");closeModal();LM.paused=false;}],
+      ["Marahi & Denda",()=>{myCl().budget+=.5;G.fp+=2;addFeed(cm,"Pemain didenda & diberi peringatan keras.");closeModal();LM.paused=false;}]];}
+  else if(type==="riot"){t="🟥 RUSUH BANYAK KARTU MERAH!";d="Keributan besar pecah! Wasit langsung mengeluarkan beberapa kartu merah!";
+    opts=[["Terima Keputusan",()=>{const r1=rand(1,2),r2=rand(1,2);LM.hRc+=r1;LM.aRc+=r2;$("lhcr").textContent="🟥".repeat(LM.hRc);$("lacr").textContent="🟥".repeat(LM.aRc);const mc=myCl();for(let i=0;i<(LM.uH?r1:r2);i++){const pl=pick(mc.pl.filter(p=>p.xi&&!p.sus));if(pl){pl.sus=2;pl.rc++;}}addFeed(cm,`🟥 TOTAL ${r1+r2} KARTU MERAH keluar!`);pushTT("@BolaChaos",`RUSUH ${r1+r2} KARTU MERAH di laga ${LM.h.nm} vs ${LM.a.nm}!`,["Kacau parah!","Bikin turnamen MMA aja 😂"]);closeModal();LM.paused=false;}]];}
+  else{t="⚠️ Dicurangi Wasit Live!";d="Wasit memberikan penalti kontroversial / menganulir gol bersih timmu di menit akhir!";
+    opts=[["Protes di Konferensi Pers",()=>{G.fp++;pushX("@WarkopBolaGlobal",`VIRAL! ${G.mgr} sindir wasit usai laga ${LM.h.nm} vs ${LM.a.nm}!`);if(Math.random()<.5){if(LM.uH)LM.as++;else LM.hs++;$("lsc").textContent=LM.hs+" - "+LM.as;}addFeed(cm,"⚠️ Keputusan kontroversial wasit mengubah jalannya laga!");closeModal();LM.paused=false;}],
+      ["Telan Pahit",()=>{G.fp+=2;G.trust=clp(G.trust+2,0,100);addFeed(cm,"Tim memilih fokus ke laga berikutnya.");closeModal();LM.paused=false;}]];}
+  showModal(`<div class="mt"><span>${t}</span></div><p class="sm mu mb3">${d}</p><div class="fcol g2">${opts.map((o,i)=>`<button class="btn ${i===0?"bp":"bgh"} w100" onclick="window.__lcb[${i}]()">${o[0]}</button>`).join("")}</div>`);
+  window.__lcb=opts.map(o=>o[1]);
+}
+function closeLive(){
+  if(!LM)return;const d=LM;LM=null;cancelAnimationFrame(rafId);$("lmod").classList.add("hidden");
+  applyMatch(d.m,d.hs,d.as,myLg());simOtherMatches(true);
+  const my=d.uH?d.hs:d.as,op=d.uH?d.as:d.hs,opp=d.uH?d.a:d.h;
+  addNews(`🏟️ Live Pekan ${G.wk}: ${d.h.nm} ${d.hs}-${d.as} ${d.a.nm}`);
+  finishWeek({win:my>op,draw:my===op,my,op,derby:d.dby},d.uH,opp,true);
+}
+
+/* POST-MATCH DRAMA / MAFIA / KOMDIS / SUPORTER / 499 */
+function maybePostMatchEvent(res,opp){
+  const ch=G.drama==="chaos"?.68:.34;if(Math.random()>ch)return;
+  const mc=myCl();
+  const r=Math.random();
+  if(!res.win&&r<.35){
+    showEv("🔥 Suporter Ngamuk & Demo #CoachOut",`Kekalahan memicu aksi protes suporter di luar stadion. Spanduk #${G.mgr}Out mulai viral di TikTok!`,[
+      ["Temui & Minta Maaf",()=>{G.trust=clp(G.trust+3,0,100);mc.mood=clp(mc.mood+4,0,100);toast("Suporter sedikit luluh.");}],
+      ["Janji Menang Pekan Depan",()=>{G.psy=2;toast("Tim termotivasi +2 OVR pekan depan!");}],
+      ["Abaikan",()=>{G.trust=clp(G.trust-6,0,100);pushTT("@SuporterGalak","Pelatih sombong nggak mau nemuin fans! #CoachOut",["Pecat!","Waduh panas"]);}]
+    ]);
+  }else if(res.derby&&r<.65){
+    const lv=rand(1,4),ded=lv===4?3:lv===3?1:0,ban=lv>=3?2:0;
+    showEv("⚖️ Sidang Komdis: Ricuh Derbi Panas!",`Terjadi kericuhan suporter saat derbi melawan ${opp.nm}. Hukuman Tingkat ${lv}/4: ${ded?`-${ded} Poin`:""} ${ban?`+ ${ban} Laga Tanpa Penonton`:""} & denda!`,[
+      ["Kooperatif (Terima)",()=>{mc.ded+=ded;mc.ban=ban;G.kom++;G.trust=clp(G.trust-3,0,100);pushX("@GosipNusantara1",`RESMI: Komdis jatuhkan sanksi tingkat ${lv} ke ${mc.nm}.`);}],
+      ["Banding (50/50)",()=>{if(Math.random()<.5){toast("🎉 Banding diterima! Hukuman batal!");}else{mc.ded+=ded;mc.ban=ban;G.kom++;toast("Banding ditolak! Hukuman tetap berlaku.","rd");}}],
+      ["Bela Suporter",()=>{mc.ded+=ded;mc.mood=clp(mc.mood+8,0,100);G.trust=clp(G.trust-5,0,100);toast("Fans senang tapi Direksi tegang.","or");}]
+    ]);
+  }else if(r<.72){
+    showEv("🕵️ Nomor Tak Dikenal (Mafia Bola)",`Pesan misterius masuk: "Setor sedikit untuk bantuan wasit & sponsor gelap di pekan depan?"`,[
+      ["Tolak Tegas (Fair Play)",()=>{G.mafR++;G.fp+=3;G.trust=clp(G.trust+3,0,100);if(G.fp>=6){mc.budget+=8;toast("🏆 Penghargaan Fair Play! +"+money(8));}else toast("Fair Play terjaga!");}],
+      ["Terima Diam-diam",()=>{G.mafA++;if(Math.random()<.35){mc.ded+=6;G.scnd++;cutSponsor();toast("🚨 TERCIDUK SATGAS ANTI-MAFIA! -6 Poin!","rd");pushX("@WarkopBolaGlobal",`SKANDAL BESAR! ${mc.nm} terciduk Satgas Anti-Mafia! -6 poin!`);}else{mc.budget+=14;G.psy=3;toast("💰 Dana gelap cair & tim terbantu!");}}]
+    ]);
+  }else if(r<.86){
+    showEv("🚩 Provokasi Suporter Lawan \"499\"",`Banner plesetan "499" dari suporter ${opp.nm} viral di media sosial memancing emosi skuad.`,[
+      ["Balas dengan Prestasi",()=>{G.psy=2;toast("Pemain fokus membalas di lapangan (+2 OVR)!");}],
+      ["Sindiran Santai di Sosmed",()=>{pushIG(mc.nm,"Fokus bola aja, nggak usah hitung banner 499 😎","#10b981","😂");toast("Netizen terhibur!");}]
+    ]);
+  }else{
+    const scs=["Gaji Telat Bocor ke Medsos","Video Dugem Pemain Viral","Isu Calo Tiket Stadion","Rumput Stadion Rusak Parah"];
+    const sc=pick(scs);G.scnd++;
+    showEv("💥 Skandal Klub: "+sc,`Berita miring "${sc}" menghantam ${mc.nm}! Sponsor mulai gelisah.`,[
+      ["Klarifikasi Resmi",()=>{G.trust=clp(G.trust-2,0,100);if(Math.random()<.3)cutSponsor();}],
+      ["Rapat Tertutup & Denda",()=>{mc.budget=Math.max(5,mc.budget-2);G.fp++;toast("Masalah diredam internal.");}]
+    ]);
+  }
+}
+function cutSponsor(){
+  const idx=G.spons.findIndex(id=>{const s=SPONSORS.find(x=>x.id===id);return s&&s.cut;});
+  if(idx>=0){const s=SPONSORS.find(x=>x.id===G.spons[idx]);G.spons.splice(idx,1);toast(`💔 Sponsor ${s.n} memutus kontrak karena skandal!`,"rd");}
+}
+function showEv(title,desc,opts){
+  window.__ev=opts.map(o=>o[1]);
+  showModal(`<div class="mt"><span>${title}</span></div><p class="sm mu mb3">${esc(desc)}</p><div class="fcol g2">${opts.map((o,i)=>`<button class="btn ${i===0?"bp":"bgh"} w100" onclick="window.__ev[${i}]();closeModal();renderAll();save()">${esc(o[0])}</button>`).join("")}</div>`);
+}
+
+/* END OF SEASON & CHAMPIONS FIREWORKS */
+function endSeason(){
+  const lg=myLg(),tbl=getTable(lg),pos=tbl.findIndex(c=>c.id===G.cl)+1,mc=myCl();
+  const champ=pos===1;let bonus=0;
+  if(champ){G.trp.push({s:G.ss,nm:lg.nm,cl:mc.nm});G.spons.forEach(sid=>{const s=SPONSORS.find(x=>x.id===sid);if(s)bonus+=s.tb/100;});mc.budget+=25+bonus;startFireworks();}
+  const sums=G.lgs.map(l=>`${l.fl} ${l.nm}: <b>${esc(getTable(l)[0].nm)}</b>`).join("<br>");
+  showModal(`<div class="mt"><span>${champ?"🏆 JUARA LIGA!!":"📅 Akhir Musim "+G.ss}</span></div>
+    <div class="sub tc mb2">${champ?`<div style="font-size:44px">🏆🎉</div><div class="xb lg gd">SELAMAT! ${esc(mc.nm)} JUARA ${esc(lg.nm)}!</div>`:`<div class="lg b">Finis Peringkat #${pos}</div>`}</div>
+    <div class="sub sm mb3"><div class="b mb1">Juara 5 Liga Paralel:</div>${sums}</div>
+    <button class="btn bp w100" onclick="nextSeason()">▶️ Mulai Musim ${G.ss+1}</button>`);
+}
+function nextSeason(){
+  stopFireworks();closeModal();G.ss++;G.wk=1;
+  G.lgs.forEach(l=>{
+    l.cl.forEach(c=>{
+      c.p=0;c.w=0;c.d=0;c.l=0;c.gf=0;c.ga=0;c.pts=0;c.ded=0;c.ws=0;c.ls=0;c.ban=0;
+      const exp=[];c.pl.forEach(p=>{p.g=0;p.a=0;p.yc=0;p.rc=0;p.cy--;if(p.ag<=22&&p.ov<p.pt)p.ov+=rand(1,2);else if(p.ag>=32)p.ov=Math.max(60,p.ov-1);p.ag++;if(p.cy<=0&&c.id!==G.cl){exp.push(p);}});
+      exp.forEach(p=>{c.pl=c.pl.filter(x=>x.id!==p.id);p.cy=0;G.fa.push(p);});
+      autoXI(c);
+    });
+    l.fx=genFix(l.cl);
+  });
+  // Handle expired own contracts
+  const mc=myCl(),gone=mc.pl.filter(p=>p.cy<=0);
+  if(gone.length){gone.forEach(p=>{mc.pl=mc.pl.filter(x=>x.id!==p.id);G.fa.push(p);});toast(`${gone.length} pemain habis kontrak & hengkang gratis!`,"or");}
+  autoXI(mc);refAgents();G.trust=clp(G.trust+8,50,100);save();renderAll();
+}
+function showFired(){
+  const offers=shuffle(myLg().cl.filter(c=>c.id!==G.cl)).slice(0,3);
+  showModal(`<div class="mt"><span class="rd">🚨 DIPECAT DIREKSI!</span></div>
+    <p class="sm mu mb3">Kepercayaan direksi jatuh di bawah 15%. Pilih klub baru untuk melanjutkan karirmu!</p>
+    <div class="fcol g2">${offers.map(c=>`<button class="btn bgh jb w100" onclick="moveClub('${c.id}')"><span>${esc(c.nm)} (OVR ${c.bOv})</span><span class="em">Terima →</span></button>`).join("")}</div>`);
+}
+function moveClub(id){const lg=G.lgs.find(l=>l.cl.some(c=>c.id===id));G.cl=id;G.lg=lg.id;G.trust=68;closeModal();save();renderAll();toast("🤝 Resmi melatih "+myCl().nm);}
+function startFireworks(){
+  const cv=$("ccv");cv.classList.remove("hidden");cv.width=innerWidth;cv.height=innerHeight;const x=cv.getContext("2d");
+  const ps=Array.from({length:120},()=>({x:rand(0,cv.width),y:rand(-cv.height,0),vy:rf(2,5),vx:rf(-1.5,1.5),c:pick(["#fbbf24","#10b981","#38bdf8","#ec4899","#f8fafc"]),s:rand(4,8)}));
+  const f=()=>{x.clearRect(0,0,cv.width,cv.height);ps.forEach(p=>{p.y+=p.vy;p.x+=p.vx;if(p.y>cv.height)p.y=-10;x.fillStyle=p.c;x.fillRect(p.x,p.y,p.s,p.s);});champRaf=requestAnimationFrame(f);};
+  cancelAnimationFrame(champRaf);champRaf=requestAnimationFrame(f);
+}
+function stopFireworks(){cancelAnimationFrame(champRaf);$("ccv").classList.add("hidden");}
+
+/* NEGOTIATION 2-STAGE & CONTRACT RENEWAL */
+let NEG=null;
+function openNeg(pid,hijack=false){
+  const fp=findP(pid);if(!fp)return;const p=fp.p,cl=fp.c,mc=myCl();
+  if(cl&&cl.id===mc.id){openRenew(pid);return;}
+  const free=!cl;
+  NEG={pid,p,cl,free,hijack,stg:free?2:1,offerFee:Math.round(p.val*10)/10,sellOn:10,wWage:Math.round(p.wg*(p.hy?1.05:1)),yrs:3,signB:Math.round(p.val*.1*10)/10,agFee:Math.round(p.val*.08*10)/10,pat:100};
+  renderNeg();
+}
+function renderNeg(){
+  if(!NEG)return;const p=NEG.p,mc=myCl(),lg=NEG.cl?NEG.cl.lg:G.lg;
+  if(NEG.stg===1){
+    showModal(`<div class="mt"><span>💼 Tahap 1/2: Tawar Klub (${esc(NEG.cl.nm)})</span><button class="btn bgh bxs" onclick="closeModal()">✕</button></div>
+      <div class="sub mb2"><div class="b">${esc(p.nm)} <span class="tag t-em">${p.pos} • OVR ${p.ov}</span> ${p.hy?`<span class="tag t-pk">📰 ${esc(p.hy.lb)}</span>`:""}</div><div class="xs mu mt1">Nilai pasar: ${money(p.val)} • Klausul Rilis: ${money(p.rcVal)} • Budgetmu: <span class="em b">${money(mc.budget)}</span></div></div>
+      <label class="xs mu b">TAWARAN BIAYA TRANSFER: <span class="em">${money(NEG.offerFee)}</span></label>
+      <input type="range" min="${Math.max(.5,Math.round(p.val*.5))}" max="${Math.round(p.rcVal*1.2)}" step="0.5" value="${NEG.offerFee}" oninput="NEG.offerFee=+this.value;$('nfv').textContent=money(NEG.offerFee)">
+      <div id="nfv" class="b em mb2">${money(NEG.offerFee)}</div>
+      <label class="xs mu b">KLAUSUL JUAL KEMBALI (%)</label>
+      <select class="sel mb3" onchange="NEG.sellOn=+this.value"><option value="0">0%</option><option value="10" selected>10% (Diskon ~5%)</option><option value="20">20% (Diskon ~12%)</option></select>
+      <div class="flex g2 wrap"><button class="btn bp" style="flex:1" onclick="subNeg1()">📤 Kirim Tawaran</button><button class="btn bg" onclick="NEG.offerFee=p.rcVal;subNeg1(true)">⚡ Tebus Klausul (${money(p.rcVal)})</button></div>`);
+  }else{
+    showModal(`<div class="mt"><span>✍️ Tahap 2/2: Kontrak &amp; Agen (${esc(p.nm)})</span><button class="btn bgh bxs" onclick="closeModal()">✕</button></div>
+      <div class="sub mb2"><div class="flex jb xs mb1"><span>Kesabaran Agen</span><span class="b">${NEG.pat}%</span></div><div class="bar"><div class="bf" style="width:${NEG.pat}%;background:${NEG.pat>50?"#10b981":NEG.pat>25?"#f97316":"#ef4444"}"></div></div><div class="xs mu mt1">${NEG.free?"🆓 Bebas Transfer (Gratis fee!)":"Fee disepakati: "+money(NEG.offerFee)} • Budget: ${money(mc.budget)}</div></div>
+      <label class="xs mu b">GAJI MINGGUAN: <span class="gd" id="nwv">${wage(NEG.wWage)}</span></label>
+      <input type="range" min="${Math.round(p.wg*.6)}" max="${Math.round(p.wg*1.8)}" step="1" value="${NEG.wWage}" oninput="NEG.wWage=+this.value;$('nwv').textContent=wage(NEG.wWage)">
+      <div class="g2c mt2 mb2">
+        <div><label class="xs mu b">DURASI</label><select class="sel" onchange="NEG.yrs=+this.value">${[1,2,3,4,5].map(y=>`<option value="${y}" ${y===NEG.yrs?"selected":""}>${y} Tahun</option>`).join("")}</select></div>
+        <div><label class="xs mu b">KOMISI AGEN (${money(NEG.agFee)})</label><input type="range" min="0" max="${Math.max(1,Math.round(p.val*.25*10)/10)}" step="0.2" value="${NEG.agFee}" oninput="NEG.agFee=+this.value"></div>
+      </div>
+      <button class="btn bp w100" onclick="subNeg2()">✅ Ajukan Kontrak &amp; Rekrut</button>`);
+  }
+}
+function subNeg1(clause=false){
+  const mc=myCl(),p=NEG.p;
+  if(NEG.offerFee>mc.budget){toast("Budget tidak cukup!","rd");return;}
+  const need=p.val*(1-NEG.sellOn*.006)*(NEG.hijack?1.15:1);
+  if(clause||NEG.offerFee>=need*.93){SFX.cs();toast("✅ Klub menyetujui fee! Lanjut negosiasi kontrak.");NEG.stg=2;renderNeg();}
+  else{toast(`Klub menolak! Minimal sekitar ${money(need)}`,"or");NEG.offerFee=Math.round(need*10)/10;renderNeg();}
+}
+function subNeg2(){
+  const mc=myCl(),p=NEG.p,tot=(NEG.free?0:NEG.offerFee)+NEG.agFee;
+  if(tot>mc.budget){toast("Budget kurang untuk transfer + komisi agen!","rd");return;}
+  const okWage=p.wg*.95,okAg=p.val*.05;
+  if(NEG.wWage<okWage||NEG.agFee<okAg){
+    NEG.pat-=rand(28,42);SFX.cd();
+    if(NEG.pat<=0){toast("❌ Agen marah & batalkan negosiasi!","rd");closeModal();NEG=null;return;}
+    toast(`Agen kurang puas! Naikkan gaji/komisi. Kesabaran: ${NEG.pat}%`,"or");renderNeg();return;
+  }
+  mc.budget=Math.round((mc.budget-tot)*10)/10;
+  if(NEG.cl)NEG.cl.pl=NEG.cl.pl.filter(x=>x.id!==p.id);
+  else G.fa=G.fa.filter(x=>x.id!==p.id);
+  G.shows.forEach(s=>s.pl=s.pl.filter(x=>x.id!==p.id));
+  p.wg=NEG.wWage;p.cy=NEG.yrs;p.sc=true;p.xi=false;mc.pl.push(p);autoXI(mc);
+  if(p.hy){const jb=rand(2,5);mc.budget+=jb;G.jrs+=jb;toast(`👕 Bonus penjualan jersey ${p.nm}: +${money(jb)}!`);}
+  pushX("@PabrisioRomano",`RESMI: ${p.nm} bergabung ke ${mc.nm} (${NEG.free?"Bebas Transfer":money(NEG.offerFee)}). SINI KITA PERGI! 🚨✅`);
+  pushIG(mc.nm,`WELCOME ${p.nm}! Kontrak ${NEG.yrs} tahun resmi diteken 🔥`,mc.c1,"✍️");
+  SFX.cs();toast(`🎉 ${p.nm} resmi bergabung!`);closeModal();NEG=null;save();renderAll();
+}
+function openRenew(pid){
+  const p=myCl().pl.find(x=>x.id===pid);if(!p)return;
+  showModal(`<div class="mt"><span>📝 Perpanjang Kontrak — ${esc(p.nm)}</span><button class="btn bgh bxs" onclick="closeModal()">✕</button></div>
+    <p class="xs mu mb2">Sisa: ${p.cy} Thn • Gaji kini: ${wage(p.wg)}</p>
+    <label class="xs mu b">GAJI BARU: <span id="rwv" class="gd">${wage(Math.round(p.wg*1.1))}</span></label>
+    <input id="rwg" type="range" min="${Math.round(p.wg*.8)}" max="${Math.round(p.wg*1.6)}" value="${Math.round(p.wg*1.1)}" oninput="$('rwv').textContent=wage(+this.value)">
+    <select id="ryr" class="sel mt2 mb3"><option value="2">2 Tahun</option><option value="3" selected>3 Tahun</option><option value="4">4 Tahun</option><option value="5">5 Tahun</option></select>
+    <button class="btn bp w100" onclick="doRenew('${pid}')">✅ Tandatangani</button>`);
+}
+function doRenew(pid){
+  const p=myCl().pl.find(x=>x.id===pid),wg=+$("rwg").value,yr=+$("ryr").value;
+  if(wg<p.wg*.95){toast("Pemain menolak kenaikan terlalu kecil!","or");return;}
+  p.wg=wg;p.cy=yr;p.mo=clp(p.mo+10,0,100);SFX.cs();toast(`✍️ Kontrak ${p.nm} diperpanjang ${yr} tahun!`);closeModal();save();renderAll();
+}
+function scoutDeep(pid){
+  const fp=findP(pid),mc=myCl();if(!fp)return;const cost=2;
+  if(mc.budget<cost){toast("Budget kurang untuk Scout Mendalam!","rd");return;}
+  mc.budget=Math.round((mc.budget-cost)*10)/10;fp.p.sc=true;
+  if(fp.p.hy)toast(fp.p.hy.real?`💎 HASIL SCOUT: ${fp.p.nm} ASLI GACOR!`:`⚠️ HASIL SCOUT: ${fp.p.nm} OVERHYPED / FLOP!`,fp.p.hy.real?"":"rd");
+  else toast(`🔍 ${fp.p.nm} terpantau: Potensi ${fp.p.pt}`);
+  save();renderAll();
+}
+function treatInjury(pid){
+  const mc=myCl(),p=mc.pl.find(x=>x.id===pid);if(!p||!p.inj)return;
+  const cost=Math.round((p.injC||15)/10*10)/10;
+  if(mc.budget<cost){toast("Budget tidak cukup untuk terapi!","rd");return;}
+  mc.budget=Math.round((mc.budget-cost)*10)/10;p.inj=Math.max(0,p.inj-Math.ceil(p.inj*.65));
+  SFX.cs();toast(`💉 Terapi sukses! Sisa cedera ${p.nm}: ${p.inj} pekan.`);save();renderAll();
+}
+function handleOffer(oid,act){
+  const i=G.offers.findIndex(x=>x.id===oid);if(i<0)return;const o=G.offers[i],mc=myCl(),p=mc.pl.find(x=>x.id===o.pid);
+  if(act==="acc"&&p){mc.budget=Math.round((mc.budget+o.bid)*10)/10;mc.pl=mc.pl.filter(x=>x.id!==p.id);G.offers.splice(i,1);autoXI(mc);SFX.cs();toast(`💰 ${p.nm} terjual ${money(o.bid)}!`);}
+  else if(act==="neg"){if(Math.random()<.55){o.bid=Math.round(o.bid*1.15*10)/10;toast(`✅ Klub setuju naik jadi ${money(o.bid)}!`);}else{G.offers.splice(i,1);toast("Klub mundur dari negosiasi.","or");}}
+  else{G.offers.splice(i,1);toast("Tawaran ditolak.");}
+  save();renderAll();
+}
+
+/* RENDERERS */
+function renderAll(){
+  if(!G)return;const mc=myCl(),lg=myLg(),tbl=getTable(lg),pos=tbl.findIndex(c=>c.id===mc.id)+1;
+  $("hcl").textContent=mc.nm;$("hsu").textContent=`Musim ${G.ss} • Pekan ${G.wk}/${lg.fx.length} • ${lg.fl} ${lg.nm}`;
+  $("strip").innerHTML=`<span class="chip em">💰 ${money(mc.budget)}</span><span class="chip gd">🏆 #${pos}</span><span class="chip">🏛️ Direksi ${G.trust}%</span><span class="chip">OVR ${clubOvr(mc).toFixed(1)}</span><span class="chip">${DIFF[G.diff].lb}</span>`;
+  const un=G.un.wa+G.un.ig+G.un.tt+G.un.x;$("fabn").textContent=un;$("fabn").classList.toggle("hidden",un<=0);
+  $("nd-sq").classList.toggle("hidden",!mc.pl.some(p=>p.inj>0||p.cy<=1));
+  $("nd-tr").textContent=G.offers.length;$("nd-tr").classList.toggle("hidden",!G.offers.length);
+  if(curTab==="home")rHome();else if(curTab==="squad")rSquad();else if(curTab==="transfer")rTransfer();
+  else if(curTab==="agents")rAgents();else if(curTab==="leagues")rLeagues();else if(curTab==="sponsors")rSponsors();else rBoard();
+}
+function rHome(){
+  const mc=myCl(),m=myNextMatch(),uH=m&&m.h===mc.id,opp=m?getCl(uH?m.a:m.h):null,dby=opp&&isDerby(mc,opp);
+  $("t-home").innerHTML=`
+    <div class="hero ${dby?"derby":""} mb3">
+      <div class="flex jb ic wrap g2 mb2">
+        <span class="tag ${dby?"t-or":"t-em"}">${dby?"🔥 DERBI PANAS":`PEKAN ${G.wk}`}</span>
+        <span class="tag t-bl">${uH?"🏠 KANDANG":"✈️ TANDANG"}</span>
+      </div>
+      ${m?`<div class="flex ic jb g2 mb3">
+        <div class="fcol ic" style="flex:1"><div class="crest" style="background:${getCl(m.h).c1};color:${getCl(m.h).c2}">${getCl(m.h).ab}</div><div class="b sm tc mt1">${esc(getCl(m.h).nm)}</div></div>
+        <div class="tc"><div class="xb" style="font-size:20px">VS</div><div class="xs mu">${dby?"Rival Abadi!":"Liga"}</div></div>
+        <div class="fcol ic" style="flex:1"><div class="crest" style="background:${getCl(m.a).c1};color:${getCl(m.a).c2}">${getCl(m.a).ab}</div><div class="b sm tc mt1">${esc(getCl(m.a).nm)}</div></div>
+      </div>
+      <div class="flex g2 wrap mb2">
+        <select id="htac" class="sel" style="flex:1;min-width:140px"><option value="balanced">⚖️ Seimbang</option><option value="attack">🔥 Gaspol Nyerang</option><option value="parkir">🚌 Parkir Bus</option><option value="tikitaka">🎯 Tiki-Taka</option><option value="utang">🏃 Kejar Kayak Utang</option></select>
+        <button class="btn bpu bsm" onclick="doPsywar()">🎙️ Psywar</button>
+      </div>
+      <div class="g2c"><button class="btn bp" onclick="startLive()">▶️ Mainkan Laga Live</button><button class="btn bg" onclick="quickSim()">⚡ Simulasi Cepat</button></div>`
+      :`<div class="tc"><button class="btn bp" onclick="endSeason()">🏆 Lihat Akhir Musim</button></div>`}
+    </div>
+    <div class="g2c-m mb3">
+      <div class="card"><div class="b mb2">⚙️ Kontrol Cepat</div>
+        <div class="xs mu mb1">Kesulitan AI</div><div class="flex g1 mb2">${Object.keys(DIFF).map(k=>`<button class="btn bxs ${G.diff===k?"bp":"bgh"}" onclick="G.diff='${k}';save();renderAll()">${k.toUpperCase()}</button>`).join("")}</div>
+        <div class="xs mu mb1">Frekuensi Drama</div><div class="flex g1"><button class="btn bxs ${G.drama==="normal"?"bp":"bgh"}" onclick="G.drama='normal';save();renderAll()">⚖️ Normal</button><button class="btn bxs ${G.drama==="chaos"?"bd":"bgh"}" onclick="G.drama='chaos';save();renderAll()">🔥 Penuh Drama!</button></div>
+      </div>
+      <div class="card"><div class="b mb2">📰 Berita Terbaru</div>${G.news.slice(0,4).map(n=>`<div class="xs mu mb1">• [P${n.wk}] ${esc(n.tx)}</div>`).join("")||`<div class="xs mu">Belum ada berita pekan ini.</div>`}</div>
+    </div>
+    <div class="card"><div class="flex jb ic mb2"><span class="b">🚨 Radar Rumor Transfer</span><button class="btn bgh bxs" onclick="openIP();openIPApp('x')">Buka 𝕏 →</button></div>
+      ${G.rumors.slice(0,3).map(r=>`<div class="sub flex jb ic g2 mb1"><div class="xs"><b>${esc(r.pnm)}</b>: ${esc(r.from)} → <b>${esc(r.to)}</b> <span class="tag t-or">Tahap ${r.stg}/4</span></div><button class="btn bg bxs" onclick="openNeg('${r.pid}',true)">⚡ Bajak</button></div>`).join("")}
+    </div>`;
+}
+function rSquad(){
+  const mc=myCl(),inj=mc.pl.filter(p=>p.inj>0);
+  $("t-squad").innerHTML=`
+    <div class="flex jb ic wrap g2 mb2"><div class="xb lg">👥 Skuad &amp; Medis (${mc.pl.length} Pemain)</div>
+      <div class="flex g1"><button class="btn bsm bpu" onclick="promoYouth()">🌟 Akademi SSB</button><button class="btn bsm bgh" onclick="autoXI(myCl());save();renderAll()">⚡ Auto XI</button></div></div>
+    ${inj.length?`<div class="card mb2" style="border-color:rgba(239,68,68,.5)"><div class="b rd mb1">🏥 Ruang Medis</div>${inj.map(p=>`<div class="flex jb ic g2 xs mb1"><span><b>${esc(p.nm)}</b> — ${p.injN} (${p.inj} pekan)</span><button class="btn bd bxs" onclick="treatInjury('${p.id}')">💉 Terapi (${money((p.injC||15)/10)})</button></div>`).join("")}</div>`:""}
+    <div class="card twrap"><table><thead><tr><th>XI</th><th>Pemain</th><th>Pos</th><th>OVR</th><th>Stm</th><th>Kontrak</th><th>Gaji</th><th>Aksi</th></tr></thead><tbody>
+      ${mc.pl.slice().sort((a,b)=>(b.xi?1:0)-(a.xi?1:0)||b.ov-a.ov).map(p=>`<tr class="${p.xi?"me":""}">
+        <td><input type="checkbox" ${p.xi?"checked":""} ${p.inj||p.sus?"disabled":""} onchange="toggleXI('${p.id}')"></td>
+        <td><b>${esc(p.nm)}</b> ${p.inj?`<span class="tag t-rd">🏥${p.inj}m</span>`:""} ${p.sus?`<span class="tag t-or">🟥${p.sus}m</span>`:""} ${p.hy?`<span class="tag t-pk">📰</span>`:""}</td>
+        <td>${p.pos}</td><td class="b em">${p.ov}</td><td>${p.st}%</td>
+        <td>${p.cy<=1?`<span class="tag t-rd">⏳ ${p.cy} Thn</span>`:`${p.cy} Thn`}</td><td class="xs">${wage(p.wg)}</td>
+        <td><button class="btn bgh bxs" onclick="openRenew('${p.id}')">📝</button> <button class="btn bd bxs" onclick="sellQuick('${p.id}')">💰</button></td>
+      </tr>`).join("")}
+    </tbody></table></div>`;
+}
+function toggleXI(pid){const p=myCl().pl.find(x=>x.id===pid);if(!p)return;if(!p.xi&&myCl().pl.filter(x=>x.xi).length>=11){toast("Maksimal 11 pemain Starting XI!","or");renderAll();return;}p.xi=!p.xi;save();renderAll();}
+function sellQuick(pid){const mc=myCl(),p=mc.pl.find(x=>x.id===pid);if(!p||mc.pl.length<=13){toast("Skuad terlalu tipis!","or");return;}if(!confirm(`Jual ${p.nm} seharga ${money(p.val*.85)}?`))return;mc.budget=Math.round((mc.budget+p.val*.85)*10)/10;mc.pl=mc.pl.filter(x=>x.id!==pid);autoXI(mc);SFX.cs();toast("Terjual!");save();renderAll();}
+function promoYouth(){if(G.ycd>0){toast(`Akademi SSB cooldown ${G.ycd} pekan lagi.`,"or");return;}const p=mkP({lg:G.lg,ag:rand(16,18),ov:rand(66,73),wk:true,sc:true,cy:3});myCl().pl.push(p);G.ycd=6;toast(`🌟 Wonderkid SSB dipromosikan: ${p.nm} (Pot ${p.pt})!`);save();renderAll();}
+function doPsywar(){const qs=[["Rendah Hati",0],["Lucu & Receh",1],["Panas & Pedas!",2]];showEv("🎙️ Konferensi Psywar Pra-Laga","Pilih nada psywar sebelum pertandingan:",qs.map(q=>[q[0],()=>{G.psy=q[1];toast(`Psywar "${q[0]}"! Efek +${q[1]} OVR`);pushIG(myCl().nm,`"Pesan ${q[0]} dari ${G.mgr} jelang laga pekan ${G.wk}!"`,"#f59e0b","🎙️");}]));}
+
+function rTransfer(){
+  let pool=[];
+  if(trFlt.free)pool=G.fa.map(p=>({p,c:null,l:myLg()}));
+  else{const lgs=trFlt.lg==="all"?G.lgs:[getLg(trFlt.lg)];lgs.forEach(l=>l.cl.forEach(c=>{if(c.id!==G.cl)c.pl.forEach(p=>pool.push({p,c,l}));}));}
+  if(trFlt.pos!=="all")pool=pool.filter(x=>x.p.pos===trFlt.pos);
+  if(trFlt.hype)pool=pool.filter(x=>!!x.p.hy);
+  if(trFlt.q)pool=pool.filter(x=>x.p.nm.toLowerCase().includes(trFlt.q.toLowerCase()));
+  pool=pool.sort((a,b)=>b.p.ov-a.p.ov).slice(0,30);
+  $("t-transfer").innerHTML=`
+    ${G.offers.length?`<div class="card mb2" style="border-color:rgba(251,191,36,.5)"><div class="b gd mb1">📩 Tawaran Masuk</div>${G.offers.map(o=>`<div class="flex jb ic wrap g1 sub mb1"><span class="xs"><b>${esc(o.buyer)}</b> menawar <b>${esc(o.pnm)}</b> seharga <b class="em">${money(o.bid)}</b></span><div class="flex g1"><button class="btn bp bxs" onclick="handleOffer('${o.id}','acc')">Terima</button><button class="btn bg bxs" onclick="handleOffer('${o.id}','neg')">+15%</button><button class="btn bd bxs" onclick="handleOffer('${o.id}','rej')">Tolak</button></div></div>`).join("")}</div>`:""}
+    <div class="card mb2"><div class="g4c mb2">
+      <input class="inp" placeholder="Cari pemain..." value="${esc(trFlt.q)}" oninput="trFlt.q=this.value;rTransfer()">
+      <select class="sel" onchange="trFlt.lg=this.value;rTransfer()"><option value="all">Semua Liga</option>${G.lgs.map(l=>`<option value="${l.id}" ${trFlt.lg===l.id?"selected":""}>${l.fl} ${l.nm}</option>`).join("")}</select>
+      <select class="sel" onchange="trFlt.pos=this.value;rTransfer()"><option value="all">Semua Posisi</option><option value="GK">GK</option><option value="DEF">DEF</option><option value="MID">MID</option><option value="FWD">FWD</option></select>
+      <div class="flex g1"><button class="btn bxs w100 ${trFlt.free?"bp":"bgh"}" onclick="trFlt.free=!trFlt.free;rTransfer()">🆓 Free</button><button class="btn bxs w100 ${trFlt.hype?"bpu":"bgh"}" onclick="trFlt.hype=!trFlt.hype;rTransfer()">📰 Hype</button></div>
+    </div></div>
+    <div class="card twrap"><table><thead><tr><th>Pemain</th><th>Klub</th><th>Pos</th><th>OVR</th><th>Nilai / Gaji</th><th>Aksi</th></tr></thead><tbody>
+      ${pool.map(({p,c})=>`<tr>
+        <td><b>${esc(p.nm)}</b> (${p.ag}) ${p.hy?`<span class="tag t-pk">📰 ${p.sc?(p.hy.real?"ASLI":"FLOP"):"HYPE"}</span>`:""}</td>
+        <td class="xs mu">${c?esc(c.nm):"🆓 Bebas Transfer"}</td><td>${p.pos}</td><td class="b em">${p.ov}</td>
+        <td class="xs">${c?money(p.val):"GRATIS"} • ${wage(p.wg)}</td>
+        <td><button class="btn bgh bxs" onclick="scoutDeep('${p.id}')">🔍</button> <button class="btn bp bxs" onclick="openNeg('${p.id}')">💼 Tawar</button></td>
+      </tr>`).join("")}
+    </tbody></table></div>`;
+}
+function rAgents(){
+  $("t-agents").innerHTML=`<div class="xb lg mb2">🕵️ 4 Super Agent Promosi Wonderkid</div>
+    <div class="g2c-m">${AGENTS.map(ag=>{const sh=G.shows.find(s=>s.ag===ag.id)||{pl:[]};
+      return`<div class="card"><div class="flex jb ic mb2"><div><div class="b">${ag.av} ${ag.n}</div><div class="xs mu">${ag.sp}</div></div><button class="btn bpu bxs" onclick="orderAgent('${ag.id}')">🔎 Order (${money(ag.oc/10)})</button></div>
+        ${sh.pl.map(p=>`<div class="sub flex jb ic g2 mb1"><div class="xs"><b>${esc(p.nm)}</b> (${p.pos}, ${p.ag} th) • OVR <b>${p.ov}</b> / Pot <b class="em">${p.pt}</b> ${p.hy?`<span class="tag t-pk">📰 Hype</span>`:""}</div><div class="flex g1"><button class="btn bgh bxs" onclick="scoutDeep('${p.id}')">🔍</button><button class="btn bp bxs" onclick="openNeg('${p.id}')">Tawar</button></div></div>`).join("")||`<div class="xs mu">Etalase sedang kosong.</div>`}
+      </div>`;}).join("")}</div>`;
+}
+function orderAgent(aid){
+  const ag=AGENTS.find(x=>x.id===aid),mc=myCl(),cost=Math.round(ag.oc/10*10)/10;
+  if(mc.budget<cost){toast("Budget kurang!","rd");return;}mc.budget=Math.round((mc.budget-cost)*10)/10;
+  const p=mkP({lg:ag.rg==="idn"?"idn":"eng",ag:rand(16,19),ov:rand(70,79),wk:true,fHy:Math.random()<.4});
+  G.shows.find(s=>s.ag===aid).pl.unshift(p);G.fa.push(p);SFX.nt();toast(`🕵️ ${ag.n} menemukan wonderkid: ${p.nm}!`);save();renderAll();
+}
+function rLeagues(){
+  const lg=getLg(selLg),tbl=getTable(lg),scorers=[];
+  lg.cl.forEach(c=>c.pl.forEach(p=>{if(p.g>0||p.a>0)scorers.push({p,c});}));
+  $("t-leagues").innerHTML=`<div class="flex g1 wrap mb2">${G.lgs.map(l=>`<button class="pill ${selLg===l.id?"act":""}" onclick="selLg='${l.id}';rLeagues()">${l.fl} ${l.nm}</button>`).join("")}</div>
+    <div class="flex g1 mb2">${[["tbl","Klasemen"],["gs","Top Skor"],["as","Top Assist"],["fx","Jadwal Pekan Ini"]].map(x=>`<button class="btn bxs ${lgSub===x[0]?"bp":"bgh"}" onclick="lgSub='${x[0]}';rLeagues()">${x[1]}</button>`).join("")}</div>
+    <div class="card twrap">${lgSub==="tbl"?`<table><thead><tr><th>#</th><th>Klub</th><th>P</th><th>M</th><th>S</th><th>K</th><th>SG</th><th>Poin</th></tr></thead><tbody>${tbl.map((c,i)=>`<tr class="${c.id===G.cl?"me":""}"><td>${i+1}</td><td>${esc(c.nm)} ${c.ded?`<span class="tag t-rd">-${c.ded}</span>`:""}</td><td>${c.p}</td><td>${c.w}</td><td>${c.d}</td><td>${c.l}</td><td>${c.gf-c.ga}</td><td class="b em">${c.pts-c.ded}</td></tr>`).join("")}</tbody></table>`
+    :lgSub==="gs"?`<table><thead><tr><th>#</th><th>Pemain</th><th>Klub</th><th>Gol</th></tr></thead><tbody>${scorers.sort((a,b)=>b.p.g-a.p.g).slice(0,15).map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.p.nm)}</td><td class="xs mu">${esc(x.c.nm)}</td><td class="b em">${x.p.g}</td></tr>`).join("")}</tbody></table>`
+    :lgSub==="as"?`<table><thead><tr><th>#</th><th>Pemain</th><th>Klub</th><th>Assist</th></tr></thead><tbody>${scorers.sort((a,b)=>b.p.a-a.p.a).slice(0,15).map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.p.nm)}</td><td class="xs mu">${esc(x.c.nm)}</td><td class="b gd">${x.p.a}</td></tr>`).join("")}</tbody></table>`
+    :`${getFixThisWeek(lg).map(m=>`<div class="sub flex jb ic mb1 xs"><span>${esc(getCl(m.h).nm)}</span><b class="em">${m.pl?m.hs+" - "+m.as:"vs"}</b><span>${esc(getCl(m.a).nm)}</span></div>`).join("")}`}</div>`;
+}
+function rSponsors(){
+  const mc=myCl();
+  $("t-sponsors").innerHTML=`<div class="xb lg mb1">🤝 Sponsor Plesetan (${G.spons.length}/3 Aktif)</div><p class="xs mu mb2">Penuhi reputasi klub untuk membuka sponsor besar. Hati-hati skandal berat bisa memutus kontrak!</p>
+    <div class="g3c">${SPONSORS.map(s=>{const on=G.spons.includes(s.id);return`<div class="card"><div class="b">${s.i} ${s.n}</div><div class="xs mu mt1">${money(s.wk/100)}/mgg • Win +${money(s.wb/100)} • Juara +${money(s.tb/100)}</div><div class="xs mt1">${s.cut?`<span class="tag t-rd">Sensitif Skandal</span>`:`<span class="tag t-em">Tahan Skandal</span>`}</div><button class="btn ${on?"bd":"bp"} bxs w100 mt2" onclick="togSpon('${s.id}')">${on?"Putus Kontrak":mc.rep>=s.rep?"Tanda Tangani":"Rep Min "+s.rep}</button></div>`;}).join("")}</div>`;
+}
+function togSpon(id){const s=SPONSORS.find(x=>x.id===id),mc=myCl();const i=G.spons.indexOf(id);if(i>=0){G.spons.splice(i,1);toast("Kontrak diputus.");}else{if(G.spons.length>=3){toast("Maksimal 3 sponsor aktif!","or");return;}if(mc.rep<s.rep){toast(`Reputasi klub belum cukup (Min ${s.rep})!`,"rd");return;}G.spons.push(id);SFX.cs();toast(`🤝 Resmi disponsori ${s.n}!`);}save();renderAll();}
+function rBoard(){
+  const tbl=getTable(myLg()),pos=tbl.findIndex(c=>c.id===G.cl)+1;
+  $("t-board").innerHTML=`<div class="card mb2"><div class="flex jb ic mb1"><span class="xb lg">🏛️ Kepercayaan Direksi</span><span class="xb ${G.trust>50?"em":"rd"}">${G.trust}%</span></div><div class="bar"><div class="bf" style="width:${G.trust}%;background:${G.trust>50?"#10b981":G.trust>25?"#f97316":"#ef4444"}"></div></div><div class="xs mu mt1">Target Resmi: Finis #${G.tgtPos} besar • Posisi saat ini: #${pos}</div></div>
+    <div class="g2c-m mb2"><div class="card"><div class="b mb2">⚖️ Rekam Integritas</div><div class="xs mb1">Skor Fair Play: <b class="em">${G.fp}</b></div><div class="xs mb1">Tawaran Mafia Ditolak: <b>${G.mafR}</b></div><div class="xs mb1">Tawaran Mafia Diterima: <b class="rd">${G.mafA}</b></div><div class="xs mb1">Sidang Komdis: <b>${G.kom}</b></div><div class="xs">Bonus Jersey Hype: <b class="gd">${money(G.jrs)}</b></div></div>
+    <div class="card"><div class="b mb2">🏆 Lemari Trofi (${G.trp.length})</div>${G.trp.map(t=>`<div class="sub xs mb1">🏆 Musim ${t.s}: <b>${esc(t.nm)}</b> (${esc(t.cl)})</div>`).join("")||`<div class="xs mu">Belum ada trofi. Ayo bawa pulang juara!</div>`}</div></div>`;
+}
+
+/* IPHONE MANAGER */
+function openIP(){$("iclk").textContent=new Date().toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"});$("ipov").classList.remove("hidden");openIPApp(ipApp);}
+function closeIP(){$("ipov").classList.add("hidden");renderAll();}
+function openIPApp(a){
+  ipApp=a;if(a!=="home")G.un[a]=0;save();const sc=$("ipscr");
+  if(a==="home"){sc.innerHTML=`<div class="iphome"><div><div class="tc"><div style="font-size:44px;font-weight:900">${$("iclk").textContent}</div><div class="xs mu">${esc(myCl().nm)} • Pekan ${G.wk}</div></div>
+    <div class="iapps">
+      <button class="iapp" onclick="openIPApp('wa')"><div class="iico" style="background:#16a34a">💬</div><span class="xs">WhatsApp</span>${G.un.wa?`<span class="ibadge">${G.un.wa}</span>`:""}</button>
+      <button class="iapp" onclick="openIPApp('ig')"><div class="iico" style="background:linear-gradient(135deg,#ec4899,#f97316)">📸</div><span class="xs">Instagram</span>${G.un.ig?`<span class="ibadge">${G.un.ig}</span>`:""}</button>
+      <button class="iapp" onclick="openIPApp('tt')"><div class="iico" style="background:#111;border:1px solid #38bdf8">🎵</div><span class="xs">TikTok</span>${G.un.tt?`<span class="ibadge">${G.un.tt}</span>`:""}</button>
+      <button class="iapp" onclick="openIPApp('x')"><div class="iico" style="background:#000;border:1px solid #475569">𝕏</div><span class="xs">Gosip</span>${G.un.x?`<span class="ibadge">${G.un.x}</span>`:""}</button>
+    </div></div><div class="sub xs tc">Pabrisio OS v14 • Dynamic Island Ready</div></div>`;}
+  else if(a==="wa"){const ch=G.wa.find(x=>x.id===waWho)||G.wa[0];
+    sc.innerHTML=`<div class="flex g1 p1" style="padding:8px;background:#0b1220;overflow-x:auto">${G.wa.map(c=>`<button class="btn bxs ${ch&&c.id===ch.id?"bp":"bgh"}" onclick="waWho='${c.id}';openIPApp('wa')">${esc(c.nm.split(" ")[0])}</button>`).join("")}</div>
+      <div class="fcol g2" style="flex:1;padding:10px;overflow-y:auto">${ch?ch.ms.map(m=>`<div class="${m.fr==="in"?"wabin":"wabout"}">${esc(m.tx)}</div>`).join(""):""}</div>
+      <div class="flex g1" style="padding:8px;border-top:1px solid #1e293b"><button class="btn bg bxs w100" onclick="askBudget()">💸 Minta Tambahan Dana</button><button class="btn bp bxs" onclick="replyWA()">Siap Bos!</button></div>`;}
+  else if(a==="ig"){sc.innerHTML=G.ig.map(p=>`<div style="border-bottom:1px solid #1e293b;padding:10px"><div class="b xs mb1">📸 ${esc(p.au)}</div><div class="tc" style="background:${p.col};border-radius:10px;padding:24px;font-size:40px">${p.ico}</div><div class="xs mt1">${esc(p.cp)}</div><button class="btn bgh bxs mt1" onclick="p_like('${p.id}')">${p.ld?"❤️":"🤍"} ${p.lk}</button></div>`).join("");}
+  else if(a==="tt"){sc.innerHTML=G.tt.map(v=>`<div class="sub" style="margin:8px"><div class="b xs em">🎵 ${esc(v.au)}</div><div class="sm mt1">${esc(v.cp)}</div><div class="xs mu mt2">❤️ ${v.lk} • Komentar netizen:</div>${v.cm.map(c=>`<div class="xs mt1">↳ ${esc(c)}</div>`).join("")}</div>`).join("");}
+  else{sc.innerHTML=`<div style="padding:9px;background:#020617;border-bottom:1px solid #1e293b" class="b xs">𝕏 Radar Rumor &amp; Insider Bola</div>`+
+    G.rumors.map(r=>`<div style="padding:8px 10px;border-bottom:1px solid #1e293b"><div class="xs bl b">${r.h}</div><div class="xs mt1">${esc(r.pnm)}: ${esc(r.from)} → <b>${esc(r.to)}</b> (${money(r.fee,r.lg)}) • Tahap ${r.stg}/4</div><button class="btn bg bxs mt1" onclick="closeIP();openNeg('${r.pid}',true)">⚡ Bajak Transfer</button></div>`).join("")+
+    G.xp.map(p=>`<div style="padding:9px 10px;border-bottom:1px solid #1e293b"><div class="xs b em">${p.h}</div><div class="xs mt1">${esc(p.tx)}</div></div>`).join("");}
+}
+function p_like(id){const p=G.ig.find(x=>x.id===id);if(p&&!p.ld){p.ld=true;p.lk++;openIPApp("ig");}}
+function askBudget(){const mc=myCl();if(Math.random()<.5){mc.budget+=8;pushWA("bos","Pak Bos Direksi","Oke saya cairkan tambahan "+money(8)+". Jangan kecewakan direksi!");SFX.cs();}else pushWA("bos","Pak Bos Direksi","Belum bisa Coach, fokus hasil dulu pekan ini!");save();openIPApp("wa");}
+function replyWA(){const ch=G.wa.find(x=>x.id===waWho);if(ch){ch.ms.push({fr:"out",tx:"Siap laksanakan, fokus penuh!"});save();openIPApp("wa");}}
+
+/* MODALS & BOOT */
+function showModal(h){$("mroot").innerHTML=`<div class="mbg" onclick="if(event.target===this&&!LM)closeModal()"><div class="mod">${h}</div></div>`;}
+function closeModal(){$("mroot").innerHTML="";}
+function goTab(t){curTab=t;["home","squad","transfer","agents","leagues","sponsors","board"].forEach(k=>$("t-"+k).classList.toggle("hidden",k!==t));document.querySelectorAll(".nb").forEach(b=>b.classList.toggle("act",b.dataset.t===t));renderAll();}
+function openSave(){
+  let cd="";if(G)try{cd=btoa(unescape(encodeURIComponent(JSON.stringify(G))));}catch(e){}
+  showModal(`<div class="mt"><span>💾 Export / Import Save</span><button class="btn bgh bxs" onclick="closeModal()">✕</button></div>
+    ${G?`<textarea id="ec" class="inp xs" rows="4" readonly>${esc(cd)}</textarea><div class="flex g2 mt1 mb2"><button class="btn bp bsm" onclick="$('ec').select();document.execCommand('copy');toast('📋 Disalin!')">📋 Salin</button><button class="btn bgh bsm" onclick="save();toast('💾 Tersimpan!')">💾 Simpan Lokal</button></div>`:""}
+    <textarea id="ic" class="inp xs" rows="3" placeholder="Tempel kode save di sini..."></textarea>
+    <div class="flex jb mt2"><button class="btn bd bsm" onclick="if(confirm('Hapus semua progres?'))hardReset()">🗑️ Reset</button><button class="btn bb bsm" onclick="impSave()">📥 Muat Save</button></div>`);
+}
+function impSave(){try{const p=JSON.parse(decodeURIComponent(escape(atob($("ic").value.trim()))));if(!p.lgs)throw 0;G=p;save();closeModal();enterApp();toast("✅ Save dimuat!");}catch(e){toast("Kode tidak valid!","rd");}}
+function setBD(d){boot.drama=d;$("bd-n").style.borderColor=d==="normal"?"var(--em)":"var(--bd)";$("bd-c").style.borderColor=d==="chaos"?"var(--rd)":"var(--bd)";}
+function setDF(d){boot.diff=d;$("df-easy").className="dbtn"+(d==="easy"?" e":"");$("df-medium").className="dbtn"+(d==="medium"?" m":"");$("df-hard").className="dbtn"+(d==="hard"?" h":"");}
+function renderBoot(){
+  $("blgs").innerHTML=LGS.map(l=>`<button class="pill ${boot.lg===l.id?"act":""}" onclick="boot.lg='${l.id}';boot.cl='${l.id}_0';renderBoot()">${l.fl} ${l.nm}</button>`).join("");
+  const ld=LGS.find(x=>x.id===boot.lg);
+  $("bclb").innerHTML=ld.cl.map((c,i)=>`<button class="copt ${boot.cl===ld.id+"_"+i?"act":""}" onclick="boot.cl='${ld.id}_${i}';renderBoot()"><div class="b sm">${esc(c[0])}</div><div class="xs mu">OVR ${c[2]}</div></button>`).join("");
+  const r=loadRaw();if(r){$("cont-box").classList.remove("hidden");$("cont-info").textContent=`${r.mgr} • Musim ${r.ss} Pekan ${r.wk}`;}
+}
+function startNew(){buildState($("bmgr").value,boot.lg,boot.cl,boot.diff,boot.drama);enterApp();}
+function resumeGame(){G=loadRaw();if(G)enterApp();}
+function enterApp(){window.__ok=true;SFX.on=G.sfx!==false;$("bsfx").textContent=SFX.on?"🔊":"🔇";$("boot").classList.add("hidden");$("app").classList.remove("hidden");goTab("home");}
+function goBoot(){$("app").classList.add("hidden");$("boot").classList.remove("hidden");renderBoot();}
+
+(function init(){renderBoot();window.__ok=true;})();
+</script>
+</body>
+</html>
